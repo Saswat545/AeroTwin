@@ -1,0 +1,2567 @@
+[
+  {
+    "label": "Undamaged",
+    "member": "OGW_CFRP_Temperature_udam/20181213T104208/pc_f40kHz.h5",
+    "arm": 0,
+    "archive_index": 1,
+    "file_id": 15129185,
+    "crc32": "7a293523",
+    "sha256": "111b4d76ae7fb44a885378f2e82939325f1fd922a7f857bc1d3bf7f852aae5fb"
+  },
+  {
+    "label": "Undamaged",
+    "member": "OGW_CFRP_Temperature_udam/20181213T131806/pc_f40kHz.h5",
+    "arm": 0,
+    "archive_index": 5,
+    "file_id": 15129185,
+    "crc32": "33b30291",
+    "sha256": "390f75e6065e6fd1cb825466e053d9cf27d866e3ba89b7b0e0350f72e31a7062"
+  },
+  {
+    "label": "Undamaged",
+    "member": "OGW_CFRP_Temperature_udam/20181213T151625/pc_f40kHz.h5",
+    "arm": 0,
+    "archive_index": 8,
+    "file_id": 15129185,
+    "crc32": "2ec1de04",
+    "sha256": "2ec86b0af9fc4656b0c5f0ea567fb766fb42c1df5daa3dd0f4058013dcaeaae3"
+  },
+  {
+    "label": "Undamaged",
+    "member": "OGW_CFRP_Temperature_udam/20181213T172818/pc_f40kHz.h5",
+    "arm": 0,
+    "archive_index": 11,
+    "file_id": 15129185,
+    "crc32": "9fb6b6e3",
+    "sha256": "07f8608d265dacbac565b41b438cff0486c87af7b84d46300bdd22ce45352f4b"
+  },
+  {
+    "label": "Undamaged",
+    "member": "OGW_CFRP_Temperature_udam/20181213T201537/pc_f40kHz.h5",
+    "arm": 0,
+    "archive_index": 15,
+    "file_id": 15129185,
+    "crc32": "61d4275c",
+    "sha256": "1b45f96ceb97146ed24f98bfa6c51724ca1850937f9243023903463c1d66d7fe"
+  },
+  {
+    "label": "Undamaged",
+    "member": "OGW_CFRP_Temperature_udam/20181213T222806/pc_f40kHz.h5",
+    "arm": 0,
+    "archive_index": 18,
+    "file_id": 15129185,
+    "crc32": "6b5a7a12",
+    "sha256": "018235d6f597948f42561d016e52a6a0f7faa87c7c323aa11b746ebdc3f4a594"
+  },
+  {
+    "label": "Undamaged",
+    "member": "OGW_CFRP_Temperature_udam/20181214T004754/pc_f40kHz.h5",
+    "arm": 0,
+    "archive_index": 21,
+    "file_id": 15129185,
+    "crc32": "ecad8472",
+    "sha256": "d0bc0159f237761ef97e81f33b6f4582e937483490004ea78e26b0f2a934d9d2"
+  },
+  {
+    "label": "Undamaged",
+    "member": "OGW_CFRP_Temperature_udam/20181214T033148/pc_f40kHz.h5",
+    "arm": 0,
+    "archive_index": 25,
+    "file_id": 15129185,
+    "crc32": "3ec40605",
+    "sha256": "8daaafcb69a09bb9d4c7503069bae3b924f0713ebf86c6ac6f6e9aef1cb238f0"
+  },
+  {
+    "label": "Undamaged",
+    "member": "OGW_CFRP_Temperature_udam/20181214T052709/pc_f40kHz.h5",
+    "arm": 0,
+    "archive_index": 28,
+    "file_id": 15129185,
+    "crc32": "a9e33761",
+    "sha256": "c75cd848968078a437efcf7c2b24bf692cfc0fcfc824f3f0c01386557e796f4e"
+  },
+  {
+    "label": "Undamaged",
+    "member": "OGW_CFRP_Temperature_udam/20181214T072318/pc_f40kHz.h5",
+    "arm": 0,
+    "archive_index": 31,
+    "file_id": 15129185,
+    "crc32": "8ad897f0",
+    "sha256": "7687363072088f62dd230262ac658026ab72aa099c8c773f0d00bc6e51722531"
+  },
+  {
+    "label": "Undamaged",
+    "member": "OGW_CFRP_Temperature_udam/20181214T101445/pc_f40kHz.h5",
+    "arm": 0,
+    "archive_index": 35,
+    "file_id": 15129185,
+    "crc32": "ce6a787a",
+    "sha256": "5ceb5c33d770d6fe6fa59900eb4a03e710fabfa73e00f7e13d8de9bf97944899"
+  },
+  {
+    "label": "Undamaged",
+    "member": "OGW_CFRP_Temperature_udam/20181214T123916/pc_f40kHz.h5",
+    "arm": 0,
+    "archive_index": 38,
+    "file_id": 15129185,
+    "crc32": "de95a654",
+    "sha256": "8e76dbe6e516a1fd58ccc7c54825cdd8f1fb86f3a6a26cf1202a33b30bca51a4"
+  },
+  {
+    "label": "Undamaged",
+    "member": "OGW_CFRP_Temperature_udam/20181214T143453/pc_f40kHz.h5",
+    "arm": 0,
+    "archive_index": 41,
+    "file_id": 15129185,
+    "crc32": "e8c0d7ac",
+    "sha256": "526b91a238cfe1e819a4eabed17a13a49c134062c826cf4d4c6540696396cba0"
+  },
+  {
+    "label": "Undamaged",
+    "member": "OGW_CFRP_Temperature_udam/20181214T172215/pc_f40kHz.h5",
+    "arm": 0,
+    "archive_index": 45,
+    "file_id": 15129185,
+    "crc32": "3e16f5d9",
+    "sha256": "a852decedf8ecde148138225234ab9b90d2a4a686dd54559ae4f205a964d0bb4"
+  },
+  {
+    "label": "Undamaged",
+    "member": "OGW_CFRP_Temperature_udam/20181214T192803/pc_f40kHz.h5",
+    "arm": 0,
+    "archive_index": 48,
+    "file_id": 15129185,
+    "crc32": "feee4b3e",
+    "sha256": "efa15c4637464036fa932c1930600cf0e4fb37d732edefd4be6efc0f788c549a"
+  },
+  {
+    "label": "Undamaged",
+    "member": "OGW_CFRP_Temperature_udam/20181214T215417/pc_f40kHz.h5",
+    "arm": 0,
+    "archive_index": 51,
+    "file_id": 15129185,
+    "crc32": "2df198b0",
+    "sha256": "f58a67a963a45a7469474fa35cb8c1e164990afa631f14956cdccf01d2f9fd4c"
+  },
+  {
+    "label": "Undamaged",
+    "member": "OGW_CFRP_Temperature_udam/20181215T002752/pc_f40kHz.h5",
+    "arm": 0,
+    "archive_index": 55,
+    "file_id": 15129185,
+    "crc32": "9b7b9b8b",
+    "sha256": "388061ee05959ed104a1ba173111151fdfcd09289f1152bd776b2f498839a8e7"
+  },
+  {
+    "label": "Undamaged",
+    "member": "OGW_CFRP_Temperature_udam/20181215T020859/pc_f40kHz.h5",
+    "arm": 0,
+    "archive_index": 58,
+    "file_id": 15129185,
+    "crc32": "c7bbbf85",
+    "sha256": "c2b6b09768e01b5359564464469be96a179cc4ad6903c4fae2146e18a0c877dd"
+  },
+  {
+    "label": "Undamaged",
+    "member": "OGW_CFRP_Temperature_udam/20181215T035559/pc_f40kHz.h5",
+    "arm": 0,
+    "archive_index": 61,
+    "file_id": 15129185,
+    "crc32": "963806dc",
+    "sha256": "1fb9d7c24313a39fad60a1b913288ce52420d34697863117c0d1bd717722a66a"
+  },
+  {
+    "label": "Undamaged",
+    "member": "OGW_CFRP_Temperature_udam/20181215T062633/pc_f40kHz.h5",
+    "arm": 0,
+    "archive_index": 65,
+    "file_id": 15129185,
+    "crc32": "da6516bb",
+    "sha256": "de4205a047e28ef129dc262853c315affec545c50fb66b3a3932038502ebb6a9"
+  },
+  {
+    "label": "Undamaged",
+    "member": "OGW_CFRP_Temperature_udam/20181215T081906/pc_f40kHz.h5",
+    "arm": 0,
+    "archive_index": 68,
+    "file_id": 15129185,
+    "crc32": "624fa10c",
+    "sha256": "bcd692a20dced2e1db62a11ad8a23262db891a55ea058d907d635b9fd83d8dc6"
+  },
+  {
+    "label": "Undamaged",
+    "member": "OGW_CFRP_Temperature_udam/20181215T100822/pc_f40kHz.h5",
+    "arm": 0,
+    "archive_index": 71,
+    "file_id": 15129185,
+    "crc32": "f2439491",
+    "sha256": "3ba187a9c94dd39aa726f84a7d774006b62838bb7bc52e8dac63887c3467ee12"
+  },
+  {
+    "label": "Undamaged",
+    "member": "OGW_CFRP_Temperature_udam/20181215T124718/pc_f40kHz.h5",
+    "arm": 0,
+    "archive_index": 75,
+    "file_id": 15129185,
+    "crc32": "8fca55c7",
+    "sha256": "2e6a110e4a5cd59bd34bf7477492d2a4615a43b8a3b0a776e9c4f8eddc004127"
+  },
+  {
+    "label": "Undamaged",
+    "member": "OGW_CFRP_Temperature_udam/20181215T144654/pc_f40kHz.h5",
+    "arm": 0,
+    "archive_index": 78,
+    "file_id": 15129185,
+    "crc32": "ea2236c6",
+    "sha256": "e043512d7348af7c02319b383ff93b795c4c44963f1023fabe80eb9a1f400379"
+  },
+  {
+    "label": "Undamaged",
+    "member": "OGW_CFRP_Temperature_udam/20181215T163333/pc_f40kHz.h5",
+    "arm": 1,
+    "archive_index": 81,
+    "file_id": 15129185,
+    "crc32": "3fc3a4df",
+    "sha256": "ddf52c381f87d6a6c18d5f61d29a31f472a3451a03a4246e53fd390b182ed785"
+  },
+  {
+    "label": "Undamaged",
+    "member": "OGW_CFRP_Temperature_udam/20181215T184809/pc_f40kHz.h5",
+    "arm": 1,
+    "archive_index": 85,
+    "file_id": 15129185,
+    "crc32": "3315944e",
+    "sha256": "6a4874a4828c2a3d4994410ec53214adf7f74d382faf93c544960b4d002f5ce6"
+  },
+  {
+    "label": "Undamaged",
+    "member": "OGW_CFRP_Temperature_udam/20181215T202509/pc_f40kHz.h5",
+    "arm": 1,
+    "archive_index": 88,
+    "file_id": 15129185,
+    "crc32": "0062d325",
+    "sha256": "756e184283dfc59a57914b51aca66bca13fb2cc986babdbc4ab80300bfc8b12e"
+  },
+  {
+    "label": "Undamaged",
+    "member": "OGW_CFRP_Temperature_udam/20181215T220653/pc_f40kHz.h5",
+    "arm": 1,
+    "archive_index": 91,
+    "file_id": 15129185,
+    "crc32": "8fe7a92a",
+    "sha256": "0c8ce8dabe8d57783661b0c5cc6adfe91d7ad6e0f7174c710a6c2222d522313e"
+  },
+  {
+    "label": "Undamaged",
+    "member": "OGW_CFRP_Temperature_udam/20181216T002110/pc_f40kHz.h5",
+    "arm": 1,
+    "archive_index": 95,
+    "file_id": 15129185,
+    "crc32": "f36513cf",
+    "sha256": "1dd41bd70e7c35b129e2f22b75102f222d58753d2d06c6febbff74805ff07a8f"
+  },
+  {
+    "label": "Undamaged",
+    "member": "OGW_CFRP_Temperature_udam/20181216T020613/pc_f40kHz.h5",
+    "arm": 1,
+    "archive_index": 98,
+    "file_id": 15129185,
+    "crc32": "c8c673e1",
+    "sha256": "07bd06f091d308452d5976436cb238f9e4c08d6ca009116ab783b6d8ab9e2579"
+  },
+  {
+    "label": "Undamaged",
+    "member": "OGW_CFRP_Temperature_udam/20181216T034552/pc_f40kHz.h5",
+    "arm": 1,
+    "archive_index": 101,
+    "file_id": 15129185,
+    "crc32": "3e9af580",
+    "sha256": "b4225db6cc74a74c4d0fd23d08166c049f0877845720336e3cf7acca2272ba38"
+  },
+  {
+    "label": "Undamaged",
+    "member": "OGW_CFRP_Temperature_udam/20181216T060149/pc_f40kHz.h5",
+    "arm": 1,
+    "archive_index": 105,
+    "file_id": 15129185,
+    "crc32": "c2928a57",
+    "sha256": "38dd93e48bc96560d21c0c04fe23239e15d550e83d31240630e86469bf6107e3"
+  },
+  {
+    "label": "Undamaged",
+    "member": "OGW_CFRP_Temperature_udam/20181216T075002/pc_f40kHz.h5",
+    "arm": 1,
+    "archive_index": 108,
+    "file_id": 15129185,
+    "crc32": "4a175b0e",
+    "sha256": "24c2c8625340c1539cd4e922d4c41f258cdc5c2127cc68113ba6899ceb2b4044"
+  },
+  {
+    "label": "Undamaged",
+    "member": "OGW_CFRP_Temperature_udam/20181216T105415/pc_f40kHz.h5",
+    "arm": 1,
+    "archive_index": 112,
+    "file_id": 15129185,
+    "crc32": "3316d2c9",
+    "sha256": "da4a41f153de17015c5fc4231f6d4a61fd97d21fdc3d8f19dc816d2b73baaa40"
+  },
+  {
+    "label": "Undamaged",
+    "member": "OGW_CFRP_Temperature_udam/20181216T123501/pc_f40kHz.h5",
+    "arm": 1,
+    "archive_index": 115,
+    "file_id": 15129185,
+    "crc32": "41d78aa3",
+    "sha256": "4bf4c6f6a8e752d2928dea903f9b52762339bd6a830ec2f44915a4d7edd70f6f"
+  },
+  {
+    "label": "Undamaged",
+    "member": "OGW_CFRP_Temperature_udam/20181216T142741/pc_f40kHz.h5",
+    "arm": 1,
+    "archive_index": 118,
+    "file_id": 15129185,
+    "crc32": "515f9cb7",
+    "sha256": "06bdbdc0e2630bb511a4e897856d9342a920c83c9fb5ba4c39bc1058a702f778"
+  },
+  {
+    "label": "Undamaged",
+    "member": "OGW_CFRP_Temperature_udam/20181216T165720/pc_f40kHz.h5",
+    "arm": 1,
+    "archive_index": 122,
+    "file_id": 15129185,
+    "crc32": "facb3529",
+    "sha256": "df8414333f09def3438ba5e638a561a668aa5a78de4e731660416ec45d630f91"
+  },
+  {
+    "label": "Undamaged",
+    "member": "OGW_CFRP_Temperature_udam/20181216T185012/pc_f40kHz.h5",
+    "arm": 1,
+    "archive_index": 125,
+    "file_id": 15129185,
+    "crc32": "03d98782",
+    "sha256": "1cdcc70ca027bb365ea90ace4e2dba2ff37b8f58cfbe7a3794a9e397aab7e86a"
+  },
+  {
+    "label": "Undamaged",
+    "member": "OGW_CFRP_Temperature_udam/20181216T204433/pc_f40kHz.h5",
+    "arm": 1,
+    "archive_index": 128,
+    "file_id": 15129185,
+    "crc32": "b3cc1673",
+    "sha256": "33999b1ac518628b4be2b072b1421144184f7db2356a826898245c6c09d52dda"
+  },
+  {
+    "label": "Undamaged",
+    "member": "OGW_CFRP_Temperature_udam/20181216T231956/pc_f40kHz.h5",
+    "arm": 1,
+    "archive_index": 132,
+    "file_id": 15129185,
+    "crc32": "d85497f1",
+    "sha256": "b2f501209d0e6a16a10a3958d30dbd351080f2df7a21cde76713d4fe24c4277d"
+  },
+  {
+    "label": "Undamaged",
+    "member": "OGW_CFRP_Temperature_udam/20181217T011023/pc_f40kHz.h5",
+    "arm": 1,
+    "archive_index": 135,
+    "file_id": 15129185,
+    "crc32": "94b8f5dc",
+    "sha256": "280c354bd359a56c8a06540725454c1228fe9401ff8363402ff9ea551f30c6fa"
+  },
+  {
+    "label": "Undamaged",
+    "member": "OGW_CFRP_Temperature_udam/20181217T033215/pc_f40kHz.h5",
+    "arm": 1,
+    "archive_index": 139,
+    "file_id": 15129185,
+    "crc32": "69669a80",
+    "sha256": "1e2cc9a43bd09eb99809768591603cbdee107c99ab01227c5a20071c83ebe65f"
+  },
+  {
+    "label": "Undamaged",
+    "member": "OGW_CFRP_Temperature_udam/20181217T052935/pc_f40kHz.h5",
+    "arm": 1,
+    "archive_index": 142,
+    "file_id": 15129185,
+    "crc32": "404bc60b",
+    "sha256": "04a58dfe007a07ce8c9802aa64b4258bc7aabb184219562ab6516e0d2cc158c2"
+  },
+  {
+    "label": "Undamaged",
+    "member": "OGW_CFRP_Temperature_udam/20181217T072611/pc_f40kHz.h5",
+    "arm": 1,
+    "archive_index": 145,
+    "file_id": 15129185,
+    "crc32": "e765f770",
+    "sha256": "d1e888347516d9c3dbf17ee31031ce1b2beb4eec9429c0c628f555eec2fa3a3a"
+  },
+  {
+    "label": "Undamaged",
+    "member": "OGW_CFRP_Temperature_udam/20181217T100105/pc_f40kHz.h5",
+    "arm": 1,
+    "archive_index": 149,
+    "file_id": 15129185,
+    "crc32": "5e9cfeb0",
+    "sha256": "c0afdfc3f141dd840f489b2effc5540dfcd4014f2a2bbb554d03d936e06730c1"
+  },
+  {
+    "label": "Undamaged",
+    "member": "OGW_CFRP_Temperature_udam/20181217T121125/pc_f40kHz.h5",
+    "arm": 1,
+    "archive_index": 152,
+    "file_id": 15129185,
+    "crc32": "84dcd086",
+    "sha256": "7f1603ee0f143f8129b715a84e40e349c92002d6e5fe88845fed3e86b2757df9"
+  },
+  {
+    "label": "Undamaged",
+    "member": "OGW_CFRP_Temperature_udam/20181217T141738/pc_f40kHz.h5",
+    "arm": 1,
+    "archive_index": 155,
+    "file_id": 15129185,
+    "crc32": "91586f0f",
+    "sha256": "f6c5bbc796ab0b3fb886846d9363059427a299513c5eaede3bd76b6fe86d2735"
+  },
+  {
+    "label": "Undamaged",
+    "member": "OGW_CFRP_Temperature_udam/20181217T174145/pc_f40kHz.h5",
+    "arm": 1,
+    "archive_index": 159,
+    "file_id": 15129185,
+    "crc32": "d4885cd5",
+    "sha256": "1f8238071cc4957ba61afbf866a2f33021ffbcde0cc294957d27f8c1ed36a624"
+  },
+  {
+    "label": "Undamaged",
+    "member": "OGW_CFRP_Temperature_udam/20181217T194825/pc_f40kHz.h5",
+    "arm": 2,
+    "archive_index": 162,
+    "file_id": 15129185,
+    "crc32": "a74e538f",
+    "sha256": "1f353e3a20ceae1ddbcb5a286eaa86f31156ddb103ce1377a0d93985e776e953"
+  },
+  {
+    "label": "Undamaged",
+    "member": "OGW_CFRP_Temperature_udam/20181217T225218/pc_f40kHz.h5",
+    "arm": 2,
+    "archive_index": 166,
+    "file_id": 15129185,
+    "crc32": "889f7db0",
+    "sha256": "b698be152d52f625af4c73202657b5aac59fcd0892d370cf41b94af7eebc8d11"
+  },
+  {
+    "label": "Undamaged",
+    "member": "OGW_CFRP_Temperature_udam/20181218T004129/pc_f40kHz.h5",
+    "arm": 2,
+    "archive_index": 169,
+    "file_id": 15129185,
+    "crc32": "a42abfaa",
+    "sha256": "31d2e04f557a1ad53f63074f4367b917e64f194094859f6d2f019224003ae125"
+  },
+  {
+    "label": "Undamaged",
+    "member": "OGW_CFRP_Temperature_udam/20181218T025703/pc_f40kHz.h5",
+    "arm": 2,
+    "archive_index": 172,
+    "file_id": 15129185,
+    "crc32": "e177fa1a",
+    "sha256": "e3dcf5563ebbaec03cb0cc7451d0187c786804192c1a5472ccd246cb42e84081"
+  },
+  {
+    "label": "Undamaged",
+    "member": "OGW_CFRP_Temperature_udam/20181218T060233/pc_f40kHz.h5",
+    "arm": 2,
+    "archive_index": 176,
+    "file_id": 15129185,
+    "crc32": "508134c2",
+    "sha256": "8192375dc4705949d71ad629d4fe70186de8006e55b472f5b8ce3680e4a2f62b"
+  },
+  {
+    "label": "Undamaged",
+    "member": "OGW_CFRP_Temperature_udam/20181218T080602/pc_f40kHz.h5",
+    "arm": 2,
+    "archive_index": 179,
+    "file_id": 15129185,
+    "crc32": "c38ee6f0",
+    "sha256": "494db6caffbbfc1bdfea30b9992c9136b9b40d1cfa42d439e7842d6928b7eb91"
+  },
+  {
+    "label": "Undamaged",
+    "member": "OGW_CFRP_Temperature_udam/20181218T100937/pc_f40kHz.h5",
+    "arm": 2,
+    "archive_index": 182,
+    "file_id": 15129185,
+    "crc32": "2640d8be",
+    "sha256": "a9e1cbbbf458ab1a8c28d4b47c843ed3537e3861ce7e16a530fc8928638edb61"
+  },
+  {
+    "label": "Undamaged",
+    "member": "OGW_CFRP_Temperature_udam/20181218T130311/pc_f40kHz.h5",
+    "arm": 2,
+    "archive_index": 186,
+    "file_id": 15129185,
+    "crc32": "c1ec8bbd",
+    "sha256": "a3deda355b17da620b879c7bb0ff85cf98014ffd12ea577d665a4f329484e1c2"
+  },
+  {
+    "label": "Undamaged",
+    "member": "OGW_CFRP_Temperature_udam/20181218T151342/pc_f40kHz.h5",
+    "arm": 2,
+    "archive_index": 189,
+    "file_id": 15129185,
+    "crc32": "397c3291",
+    "sha256": "bdabe0acc8bdea061afa811be5614b11c72eb81fb11122cee9bbcedee0425316"
+  },
+  {
+    "label": "Undamaged",
+    "member": "OGW_CFRP_Temperature_udam/20181218T174600/pc_f40kHz.h5",
+    "arm": 2,
+    "archive_index": 193,
+    "file_id": 15129185,
+    "crc32": "15e171e8",
+    "sha256": "e86e357ba67970e4510adef400ce08dded3d57ceae6681db58781ebfcb126e49"
+  },
+  {
+    "label": "Undamaged",
+    "member": "OGW_CFRP_Temperature_udam/20181218T193252/pc_f40kHz.h5",
+    "arm": 2,
+    "archive_index": 196,
+    "file_id": 15129185,
+    "crc32": "5e6ea22e",
+    "sha256": "aaf892574b0b3ec8dd716a618fcffc54444d8cdbdcb5e587ce98d25cd508cb9d"
+  },
+  {
+    "label": "Undamaged",
+    "member": "OGW_CFRP_Temperature_udam/20181218T220324/pc_f40kHz.h5",
+    "arm": 2,
+    "archive_index": 199,
+    "file_id": 15129185,
+    "crc32": "2c3d7d04",
+    "sha256": "77ed98923e17c2bd5816ca9137b5ce5fe2c90c7444cd665806a868024cbf2815"
+  },
+  {
+    "label": "Undamaged",
+    "member": "OGW_CFRP_Temperature_udam/20181219T003722/pc_f40kHz.h5",
+    "arm": 2,
+    "archive_index": 203,
+    "file_id": 15129185,
+    "crc32": "c6d039a4",
+    "sha256": "444ad8d86a985d7ee3af35c3e1162eda47122d69ae224bb46faf278cea0c8a93"
+  },
+  {
+    "label": "Undamaged",
+    "member": "OGW_CFRP_Temperature_udam/20181219T024508/pc_f40kHz.h5",
+    "arm": 2,
+    "archive_index": 206,
+    "file_id": 15129185,
+    "crc32": "db47466d",
+    "sha256": "fc22fd70bede475f821fa2de4af15b53d53003e30e582cb457b46d4685bcf317"
+  },
+  {
+    "label": "Undamaged",
+    "member": "OGW_CFRP_Temperature_udam/20181219T044724/pc_f40kHz.h5",
+    "arm": 2,
+    "archive_index": 209,
+    "file_id": 15129185,
+    "crc32": "f4e87c17",
+    "sha256": "3c67e7a4f262dad142dfdf9460479c91a1e692af4dca4d1712fcbbd2c3ed87d1"
+  },
+  {
+    "label": "Undamaged",
+    "member": "OGW_CFRP_Temperature_udam/20181219T080400/pc_f40kHz.h5",
+    "arm": 2,
+    "archive_index": 213,
+    "file_id": 15129185,
+    "crc32": "4d4f5ccd",
+    "sha256": "3f5067eed3214a0120e86b5cc3bc33989f09787821d56ad36fcb0bdf05bd62d6"
+  },
+  {
+    "label": "Undamaged",
+    "member": "OGW_CFRP_Temperature_udam/20181219T094933/pc_f40kHz.h5",
+    "arm": 2,
+    "archive_index": 216,
+    "file_id": 15129185,
+    "crc32": "ea64b5c5",
+    "sha256": "9bd6f67f20ed75fff751f6cdf013ef11f20192af1afdd243c12c9edb4b62de6f"
+  },
+  {
+    "label": "Undamaged",
+    "member": "OGW_CFRP_Temperature_udam/20181219T121652/pc_f40kHz.h5",
+    "arm": 2,
+    "archive_index": 220,
+    "file_id": 15129185,
+    "crc32": "772e99ca",
+    "sha256": "de7081139dd052a4d188ad2cd32f7c3d3013bb69981e26fa4a0b647e1d84f8e3"
+  },
+  {
+    "label": "Undamaged",
+    "member": "OGW_CFRP_Temperature_udam/20181219T140407/pc_f40kHz.h5",
+    "arm": 2,
+    "archive_index": 223,
+    "file_id": 15129185,
+    "crc32": "ad854b72",
+    "sha256": "68e1e666e4802aec178aec3dcd121588cb0dfae8a0057608ed704638e5605aa3"
+  },
+  {
+    "label": "Undamaged",
+    "member": "OGW_CFRP_Temperature_udam/20181219T154417/pc_f40kHz.h5",
+    "arm": 2,
+    "archive_index": 226,
+    "file_id": 15129185,
+    "crc32": "42b4c1b5",
+    "sha256": "8a6c8355881fa0f8b7c183f7d29b41edd8c6bc0df18a621131d0f6645c4e998a"
+  },
+  {
+    "label": "Undamaged",
+    "member": "OGW_CFRP_Temperature_udam/20181219T181906/pc_f40kHz.h5",
+    "arm": 2,
+    "archive_index": 230,
+    "file_id": 15129185,
+    "crc32": "b266fe0e",
+    "sha256": "e362d75f57e29222964d3bf155139b2d89eff8a90b23247e671ed7de4ec59536"
+  },
+  {
+    "label": "Undamaged",
+    "member": "OGW_CFRP_Temperature_udam/20181219T195258/pc_f40kHz.h5",
+    "arm": 2,
+    "archive_index": 233,
+    "file_id": 15129185,
+    "crc32": "d98bea1c",
+    "sha256": "c27b1b6ed19e3492cfd1174f0af081d199f56787f6d0c073bc19caf1a07528ac"
+  },
+  {
+    "label": "Undamaged",
+    "member": "OGW_CFRP_Temperature_udam/20181219T212918/pc_f40kHz.h5",
+    "arm": 2,
+    "archive_index": 236,
+    "file_id": 15129185,
+    "crc32": "4564d9b2",
+    "sha256": "0773d53c34acd9fa723e36a0d3053593b0e0ec2cbb3d7e54243f0f4312cbefbd"
+  },
+  {
+    "label": "Undamaged",
+    "member": "OGW_CFRP_Temperature_udam/20181219T235730/pc_f40kHz.h5",
+    "arm": 2,
+    "archive_index": 240,
+    "file_id": 15129185,
+    "crc32": "309ded3c",
+    "sha256": "f4ab698d475a8c9ffea9524ecefa72c896225c28e59a3c62a4c00be59354bb31"
+  },
+  {
+    "label": "Undamaged",
+    "member": "OGW_CFRP_Temperature_udam/20181220T014335/pc_f40kHz.h5",
+    "arm": 3,
+    "archive_index": 243,
+    "file_id": 15129185,
+    "crc32": "f3ba0cab",
+    "sha256": "7831523dc72ba19fa8dc1d26ff58731bfe88f8e04192b3f26dcba4028678eff5"
+  },
+  {
+    "label": "Undamaged",
+    "member": "OGW_CFRP_Temperature_udam/20181220T041331/pc_f40kHz.h5",
+    "arm": 3,
+    "archive_index": 247,
+    "file_id": 15129185,
+    "crc32": "ee835c34",
+    "sha256": "8e85601885304e723585ffc721138a92a2f8805e165005a32ce5421cace4bb56"
+  },
+  {
+    "label": "Undamaged",
+    "member": "OGW_CFRP_Temperature_udam/20181220T060457/pc_f40kHz.h5",
+    "arm": 3,
+    "archive_index": 250,
+    "file_id": 15129185,
+    "crc32": "db282921",
+    "sha256": "03ba34acf3c2ea5f9a5f334c90e780d369e916ae65722666759a23823d10daa5"
+  },
+  {
+    "label": "Undamaged",
+    "member": "OGW_CFRP_Temperature_udam/20181220T075353/pc_f40kHz.h5",
+    "arm": 3,
+    "archive_index": 253,
+    "file_id": 15129185,
+    "crc32": "dd739fad",
+    "sha256": "ddc67ad4963a5c8e3092389b29f4bc0c200445e963b6d2a5adbbfba09db2e673"
+  },
+  {
+    "label": "Undamaged",
+    "member": "OGW_CFRP_Temperature_udam/20181220T101518/pc_f40kHz.h5",
+    "arm": 3,
+    "archive_index": 257,
+    "file_id": 15129185,
+    "crc32": "895af130",
+    "sha256": "f69c57f6af4a20167f715e368a3b18f59c0645f39906eae2663de83de3adcbfb"
+  },
+  {
+    "label": "Undamaged",
+    "member": "OGW_CFRP_Temperature_udam/20181220T120217/pc_f40kHz.h5",
+    "arm": 3,
+    "archive_index": 260,
+    "file_id": 15129185,
+    "crc32": "2dae16ef",
+    "sha256": "c8b23346b4daa431197f9624f47aa51e221091aa903222f8087c3b3571c42bbb"
+  },
+  {
+    "label": "Undamaged",
+    "member": "OGW_CFRP_Temperature_udam/20181220T134827/pc_f40kHz.h5",
+    "arm": 3,
+    "archive_index": 263,
+    "file_id": 15129185,
+    "crc32": "2c20c578",
+    "sha256": "b62274d92d10587554c7ac2aea9eb97153472c5352e3cc99a54c1312a00996c8"
+  },
+  {
+    "label": "Undamaged",
+    "member": "OGW_CFRP_Temperature_udam/20181220T160934/pc_f40kHz.h5",
+    "arm": 3,
+    "archive_index": 267,
+    "file_id": 15129185,
+    "crc32": "98e0c289",
+    "sha256": "b2f1c9146adeaea211c8655e33ff063bafb9cad222bae75e9979718bd09b2d1d"
+  },
+  {
+    "label": "Undamaged",
+    "member": "OGW_CFRP_Temperature_udam/20181220T181329/pc_f40kHz.h5",
+    "arm": 3,
+    "archive_index": 270,
+    "file_id": 15129185,
+    "crc32": "ce7c8ecc",
+    "sha256": "63de146e017302ba40acad364b1130c8ded3d2089256a1e98c9a8df981e81afe"
+  },
+  {
+    "label": "Undamaged",
+    "member": "OGW_CFRP_Temperature_udam/20181220T202210/pc_f40kHz.h5",
+    "arm": 3,
+    "archive_index": 273,
+    "file_id": 15129185,
+    "crc32": "299806d5",
+    "sha256": "f7776a189dd1d180deb4b7a4442555145f6a98cc422a86bec1de64a8d9c52fee"
+  },
+  {
+    "label": "Undamaged",
+    "member": "OGW_CFRP_Temperature_udam/20181220T224236/pc_f40kHz.h5",
+    "arm": 3,
+    "archive_index": 277,
+    "file_id": 15129185,
+    "crc32": "afa791f1",
+    "sha256": "82e6c7bf8497b06fa4da12e23c62433054b2a893282ec9b8a6631a60130074bf"
+  },
+  {
+    "label": "Undamaged",
+    "member": "OGW_CFRP_Temperature_udam/20181221T002714/pc_f40kHz.h5",
+    "arm": 3,
+    "archive_index": 280,
+    "file_id": 15129185,
+    "crc32": "d95cb33b",
+    "sha256": "cd49d4101f10be6399de11b8a35b04340d0b3f6c33680998377a9c764cfd6805"
+  },
+  {
+    "label": "Undamaged",
+    "member": "OGW_CFRP_Temperature_udam/20181221T022419/pc_f40kHz.h5",
+    "arm": 3,
+    "archive_index": 283,
+    "file_id": 15129185,
+    "crc32": "ccb07c5b",
+    "sha256": "edd17e2217799ed078897d27ede13abe8d433b0b77cc5e99c4845bf8b822e481"
+  },
+  {
+    "label": "Undamaged",
+    "member": "OGW_CFRP_Temperature_udam/20181221T050336/pc_f40kHz.h5",
+    "arm": 3,
+    "archive_index": 287,
+    "file_id": 15129185,
+    "crc32": "287d924e",
+    "sha256": "062d27e13fa318e6c3c31681b92dba3009a885c87f267923889589a92b4d55ad"
+  },
+  {
+    "label": "Undamaged",
+    "member": "OGW_CFRP_Temperature_udam/20181221T065529/pc_f40kHz.h5",
+    "arm": 3,
+    "archive_index": 290,
+    "file_id": 15129185,
+    "crc32": "8eff7d7a",
+    "sha256": "e979a1b3fe64ce69b4ba7b68e85a2b8e498b489766aff5f46646f99c9841e1df"
+  },
+  {
+    "label": "Undamaged",
+    "member": "OGW_CFRP_Temperature_udam/20181221T083625/pc_f40kHz.h5",
+    "arm": 3,
+    "archive_index": 293,
+    "file_id": 15129185,
+    "crc32": "f0eb730b",
+    "sha256": "5eb4669fe885f18488e6ac0b00e801d3df14513fc99ab1e2d8799327a300a4e4"
+  },
+  {
+    "label": "Undamaged",
+    "member": "OGW_CFRP_Temperature_udam/20181221T105718/pc_f40kHz.h5",
+    "arm": 3,
+    "archive_index": 297,
+    "file_id": 15129185,
+    "crc32": "89d86a51",
+    "sha256": "b8422c38c71e14377ef6740d2dc463e5b1a82451066a842e5ace9023af686267"
+  },
+  {
+    "label": "Undamaged",
+    "member": "OGW_CFRP_Temperature_udam/20181221T123718/pc_f40kHz.h5",
+    "arm": 3,
+    "archive_index": 300,
+    "file_id": 15129185,
+    "crc32": "fa6577d4",
+    "sha256": "5687989480e7868c989f240722db0093bdee31a902c58e7f0f8edfd0d798276d"
+  },
+  {
+    "label": "Undamaged",
+    "member": "OGW_CFRP_Temperature_udam/20181221T141603/pc_f40kHz.h5",
+    "arm": 3,
+    "archive_index": 303,
+    "file_id": 15129185,
+    "crc32": "4f25a9f3",
+    "sha256": "a87220f35db7fbdd22b6d431a59662c89fb40e38e94378a9a2825c35ea480d59"
+  },
+  {
+    "label": "Undamaged",
+    "member": "OGW_CFRP_Temperature_udam/20181221T162951/pc_f40kHz.h5",
+    "arm": 3,
+    "archive_index": 307,
+    "file_id": 15129185,
+    "crc32": "4f70dae3",
+    "sha256": "1735d15541d1a89b88e11368866e500f488d7130a623fd89a90767b70a672b0a"
+  },
+  {
+    "label": "Undamaged",
+    "member": "OGW_CFRP_Temperature_udam/20181221T181932/pc_f40kHz.h5",
+    "arm": 3,
+    "archive_index": 310,
+    "file_id": 15129185,
+    "crc32": "40dab5ca",
+    "sha256": "4698d2667c4430aaa7da43badd454bd0178fc3b91a0048fb7f58fc0df0ca95cc"
+  },
+  {
+    "label": "Undamaged",
+    "member": "OGW_CFRP_Temperature_udam/20181221T201306/pc_f40kHz.h5",
+    "arm": 3,
+    "archive_index": 313,
+    "file_id": 15129185,
+    "crc32": "b79f916d",
+    "sha256": "25ec001d44c954e223e4a1de44b1194ec2f2e23435253a152a6589db118bfc2d"
+  },
+  {
+    "label": "Undamaged",
+    "member": "OGW_CFRP_Temperature_udam/20181221T233539/pc_f40kHz.h5",
+    "arm": 3,
+    "archive_index": 317,
+    "file_id": 15129185,
+    "crc32": "c478657d",
+    "sha256": "76696013715a9fb9251afb2cf8bdd1be0d7adb616186a7943cff409e07165c55"
+  },
+  {
+    "label": "Undamaged",
+    "member": "OGW_CFRP_Temperature_udam/20181222T020741/pc_f40kHz.h5",
+    "arm": 3,
+    "archive_index": 320,
+    "file_id": 15129185,
+    "crc32": "c5519a43",
+    "sha256": "cd74bacb1348c85e749ba58dff58c1aafffa350bfa946d30aa9715dd1afce33d"
+  },
+  {
+    "label": "D04",
+    "member": "OGW_CFRP_Temperature_dam_D04/20190104T123220/pc_f40kHz.h5",
+    "arm": 0,
+    "archive_index": 1,
+    "file_id": 15117569,
+    "crc32": "62dc7e59",
+    "sha256": "e3ba4d64d6774891e95901570d9d8818325dff85a184b97006809bbc009cf55c"
+  },
+  {
+    "label": "D04",
+    "member": "OGW_CFRP_Temperature_dam_D04/20190104T150329/pc_f40kHz.h5",
+    "arm": 0,
+    "archive_index": 5,
+    "file_id": 15117569,
+    "crc32": "2adeeb7b",
+    "sha256": "bd81e207c510f5f97ea0b8800cc7d37a5a50b3491870ee55ced80c1e838ef8a6"
+  },
+  {
+    "label": "D04",
+    "member": "OGW_CFRP_Temperature_dam_D04/20190104T171546/pc_f40kHz.h5",
+    "arm": 0,
+    "archive_index": 8,
+    "file_id": 15117569,
+    "crc32": "1ab48d9e",
+    "sha256": "275073c7bb1deb5afaca0564f28ca499e8159f5f014851b695d1ef472bfd8d85"
+  },
+  {
+    "label": "D04",
+    "member": "OGW_CFRP_Temperature_dam_D04/20190104T193142/pc_f40kHz.h5",
+    "arm": 0,
+    "archive_index": 11,
+    "file_id": 15117569,
+    "crc32": "3b3e8624",
+    "sha256": "259ae627295246a4312a8192736e58ca69f268e01e94c00a7b3b9b47a634de41"
+  },
+  {
+    "label": "D04",
+    "member": "OGW_CFRP_Temperature_dam_D04/20190104T223212/pc_f40kHz.h5",
+    "arm": 0,
+    "archive_index": 15,
+    "file_id": 15117569,
+    "crc32": "26d5de56",
+    "sha256": "31ae25d03444ac36f92b245fbad4e405b6088dce2878cf9813f684f96629926b"
+  },
+  {
+    "label": "D04",
+    "member": "OGW_CFRP_Temperature_dam_D04/20190105T002610/pc_f40kHz.h5",
+    "arm": 0,
+    "archive_index": 18,
+    "file_id": 15117569,
+    "crc32": "f31c16cd",
+    "sha256": "4598cd2865f027cb378cda32cd2cb9b51ae0650e828a305d2c99721f4a7fdae1"
+  },
+  {
+    "label": "D04",
+    "member": "OGW_CFRP_Temperature_dam_D04/20190105T023659/pc_f40kHz.h5",
+    "arm": 0,
+    "archive_index": 21,
+    "file_id": 15117569,
+    "crc32": "0f05bded",
+    "sha256": "fac725738c4e06a612ecba07bc04d3a662fa56d66d26a7a8437f01702a5906e2"
+  },
+  {
+    "label": "D04",
+    "member": "OGW_CFRP_Temperature_dam_D04/20190105T051049/pc_f40kHz.h5",
+    "arm": 0,
+    "archive_index": 25,
+    "file_id": 15117569,
+    "crc32": "62d4dd27",
+    "sha256": "6ab1fe9ead991074fa0fe057465d28b35abf3485bb499a99b47ba6bd043677c0"
+  },
+  {
+    "label": "D04",
+    "member": "OGW_CFRP_Temperature_dam_D04/20190105T070605/pc_f40kHz.h5",
+    "arm": 0,
+    "archive_index": 28,
+    "file_id": 15117569,
+    "crc32": "7731f638",
+    "sha256": "f91cc2fa76c177a97879708378b0980a2079fa344d34d1853e1da4e8584c20bb"
+  },
+  {
+    "label": "D04",
+    "member": "OGW_CFRP_Temperature_dam_D04/20190105T091617/pc_f40kHz.h5",
+    "arm": 0,
+    "archive_index": 31,
+    "file_id": 15117569,
+    "crc32": "fc94595b",
+    "sha256": "da02a1a40769ce7058f8188136be441afd44f01111a5f29a38057d8e0f0e9b4e"
+  },
+  {
+    "label": "D04",
+    "member": "OGW_CFRP_Temperature_dam_D04/20190105T121039/pc_f40kHz.h5",
+    "arm": 0,
+    "archive_index": 35,
+    "file_id": 15117569,
+    "crc32": "aa604d2c",
+    "sha256": "91253a424079238b610d8739b0fe67242318517d38548fa2356a1712d7be0d9f"
+  },
+  {
+    "label": "D04",
+    "member": "OGW_CFRP_Temperature_dam_D04/20190105T141529/pc_f40kHz.h5",
+    "arm": 0,
+    "archive_index": 38,
+    "file_id": 15117569,
+    "crc32": "3fa7e539",
+    "sha256": "26ccc255221ef8d622f991f18441617e4509934003ddc3ee1363c49be1407d89"
+  },
+  {
+    "label": "D04",
+    "member": "OGW_CFRP_Temperature_dam_D04/20190105T163313/pc_f40kHz.h5",
+    "arm": 0,
+    "archive_index": 41,
+    "file_id": 15117569,
+    "crc32": "1e6239f2",
+    "sha256": "0fad00872f3028de26f8619ee50942ad6c55baadf82686f47dd541ca306187b8"
+  },
+  {
+    "label": "D04",
+    "member": "OGW_CFRP_Temperature_dam_D04/20190105T192907/pc_f40kHz.h5",
+    "arm": 0,
+    "archive_index": 45,
+    "file_id": 15117569,
+    "crc32": "55f21ca8",
+    "sha256": "c38198520274c9cf2f710bdb85dd6dfdab1b92cff78959da7501d97e693bc0fc"
+  },
+  {
+    "label": "D04",
+    "member": "OGW_CFRP_Temperature_dam_D04/20190105T213824/pc_f40kHz.h5",
+    "arm": 0,
+    "archive_index": 48,
+    "file_id": 15117569,
+    "crc32": "4e7f322c",
+    "sha256": "eb2e9f3b8614ccf9b7efdb351118ee1f8f8969dc57e12d141666c48f5d89e053"
+  },
+  {
+    "label": "D04",
+    "member": "OGW_CFRP_Temperature_dam_D04/20190105T234838/pc_f40kHz.h5",
+    "arm": 0,
+    "archive_index": 51,
+    "file_id": 15117569,
+    "crc32": "883b90b4",
+    "sha256": "a0cbe6f0de46e49548c77fc7c7a4493cedd4716f5bc6c56a0d02c8a844f6ab62"
+  },
+  {
+    "label": "D04",
+    "member": "OGW_CFRP_Temperature_dam_D04/20190106T024830/pc_f40kHz.h5",
+    "arm": 0,
+    "archive_index": 55,
+    "file_id": 15117569,
+    "crc32": "d73f744c",
+    "sha256": "6f8ab68afb30948744bc21c8542ce544b4af88d65f3cc4620e348dd6486978ac"
+  },
+  {
+    "label": "D04",
+    "member": "OGW_CFRP_Temperature_dam_D04/20190106T043445/pc_f40kHz.h5",
+    "arm": 0,
+    "archive_index": 58,
+    "file_id": 15117569,
+    "crc32": "99758870",
+    "sha256": "7a9ccd09f2a507fe2d5e1e873ea766d7de1bdfc04197ff74f586ce0fa1691c06"
+  },
+  {
+    "label": "D04",
+    "member": "OGW_CFRP_Temperature_dam_D04/20190106T060911/pc_f40kHz.h5",
+    "arm": 0,
+    "archive_index": 61,
+    "file_id": 15117569,
+    "crc32": "f6ab2ea3",
+    "sha256": "51076abfd754551fe9f61c63121a79de1aa2e3661ce099eed2b755718d0d2bc8"
+  },
+  {
+    "label": "D04",
+    "member": "OGW_CFRP_Temperature_dam_D04/20190106T081208/pc_f40kHz.h5",
+    "arm": 0,
+    "archive_index": 65,
+    "file_id": 15117569,
+    "crc32": "23d0054a",
+    "sha256": "29a07afc3ff590a0fa16736fc850a1f489720327527d42dc468e4c5e5f96fee0"
+  },
+  {
+    "label": "D04",
+    "member": "OGW_CFRP_Temperature_dam_D04/20190106T094356/pc_f40kHz.h5",
+    "arm": 0,
+    "archive_index": 68,
+    "file_id": 15117569,
+    "crc32": "6e476580",
+    "sha256": "fda73cd30763793cc8be6580b0962cd1d14e8f1461cf5f990fbe60bc0961b248"
+  },
+  {
+    "label": "D04",
+    "member": "OGW_CFRP_Temperature_dam_D04/20190106T111549/pc_f40kHz.h5",
+    "arm": 0,
+    "archive_index": 71,
+    "file_id": 15117569,
+    "crc32": "e18b3644",
+    "sha256": "ae065d90f4b01083908dadc646820dcb41d7930c76203c8a5a0831209e54779d"
+  },
+  {
+    "label": "D04",
+    "member": "OGW_CFRP_Temperature_dam_D04/20190106T131745/pc_f40kHz.h5",
+    "arm": 0,
+    "archive_index": 75,
+    "file_id": 15117569,
+    "crc32": "bdeff0d6",
+    "sha256": "0ceb4a0d00a2ec1fa74560528d5a361979b1318f4bc5a18485670d6e31aa4c50"
+  },
+  {
+    "label": "D04",
+    "member": "OGW_CFRP_Temperature_dam_D04/20190106T144924/pc_f40kHz.h5",
+    "arm": 0,
+    "archive_index": 78,
+    "file_id": 15117569,
+    "crc32": "448c95a9",
+    "sha256": "078bec25c3384d8fe2acd795f909dbb6545fe3df73870950930dca0d4fb57d84"
+  },
+  {
+    "label": "D04",
+    "member": "OGW_CFRP_Temperature_dam_D04/20190106T162938/pc_f40kHz.h5",
+    "arm": 1,
+    "archive_index": 81,
+    "file_id": 15117569,
+    "crc32": "cf56c680",
+    "sha256": "1d1a845a07bbb642e140c5bd4ad22c3a0c4d6fc7fd0335c0069cabd67b755d5a"
+  },
+  {
+    "label": "D04",
+    "member": "OGW_CFRP_Temperature_dam_D04/20190106T185928/pc_f40kHz.h5",
+    "arm": 1,
+    "archive_index": 85,
+    "file_id": 15117569,
+    "crc32": "27de89a7",
+    "sha256": "b8b00a3b7c3ea2503d9e1bce5f7b39a680e448eb8787c954b3b5b53f5dc8b72d"
+  },
+  {
+    "label": "D04",
+    "member": "OGW_CFRP_Temperature_dam_D04/20190106T205328/pc_f40kHz.h5",
+    "arm": 1,
+    "archive_index": 88,
+    "file_id": 15117569,
+    "crc32": "5254093b",
+    "sha256": "587f129ce7869ae259a74882edc64d2ea3f352a299c1175ed15ce97fdc511f93"
+  },
+  {
+    "label": "D04",
+    "member": "OGW_CFRP_Temperature_dam_D04/20190106T224306/pc_f40kHz.h5",
+    "arm": 1,
+    "archive_index": 91,
+    "file_id": 15117569,
+    "crc32": "3b6a524a",
+    "sha256": "8cc30e88af38649eafc9219fddcaccf89bff4de9803e63402b2e45a1e38be986"
+  },
+  {
+    "label": "D04",
+    "member": "OGW_CFRP_Temperature_dam_D04/20190107T010727/pc_f40kHz.h5",
+    "arm": 1,
+    "archive_index": 95,
+    "file_id": 15117569,
+    "crc32": "18b530df",
+    "sha256": "ad6031d1edb65bcd3c4b4fc9cb9c64a4f68079241e0270d39ef19f6084c5ebf7"
+  },
+  {
+    "label": "D04",
+    "member": "OGW_CFRP_Temperature_dam_D04/20190107T025012/pc_f40kHz.h5",
+    "arm": 1,
+    "archive_index": 98,
+    "file_id": 15117569,
+    "crc32": "e6db18c1",
+    "sha256": "1542050bff2707d72d52e7ea537bcb4d90812e1c30b4d7367ccdcd50a9c2502a"
+  },
+  {
+    "label": "D04",
+    "member": "OGW_CFRP_Temperature_dam_D04/20190107T042949/pc_f40kHz.h5",
+    "arm": 1,
+    "archive_index": 101,
+    "file_id": 15117569,
+    "crc32": "4903375b",
+    "sha256": "6428960fa49136bd6253aa47dab442611439abfdb3c085d9a5f147b7b59091e8"
+  },
+  {
+    "label": "D04",
+    "member": "OGW_CFRP_Temperature_dam_D04/20190107T065001/pc_f40kHz.h5",
+    "arm": 1,
+    "archive_index": 105,
+    "file_id": 15117569,
+    "crc32": "7018a20f",
+    "sha256": "7622f0f53be1e1f0944eabe40c05a8358a6ace471b688b1f683fa1bc66dbd749"
+  },
+  {
+    "label": "D04",
+    "member": "OGW_CFRP_Temperature_dam_D04/20190107T082620/pc_f40kHz.h5",
+    "arm": 1,
+    "archive_index": 108,
+    "file_id": 15117569,
+    "crc32": "bed22ca5",
+    "sha256": "583cb91486b48eb583468c0fc79d46791962bf394681e58729ce6275febd4c41"
+  },
+  {
+    "label": "D04",
+    "member": "OGW_CFRP_Temperature_dam_D04/20190107T103150/pc_f40kHz.h5",
+    "arm": 1,
+    "archive_index": 112,
+    "file_id": 15117569,
+    "crc32": "c574e9d0",
+    "sha256": "112a74816d08cace8a650cef3ff944aced3d403a5963ed919e91dd69dd0d8b1d"
+  },
+  {
+    "label": "D04",
+    "member": "OGW_CFRP_Temperature_dam_D04/20190107T121614/pc_f40kHz.h5",
+    "arm": 1,
+    "archive_index": 115,
+    "file_id": 15117569,
+    "crc32": "09ea7d79",
+    "sha256": "375abf74b0d7c6929cd6cccbaf06e1890590cadc130fd4421abc08a690aaa80b"
+  },
+  {
+    "label": "D04",
+    "member": "OGW_CFRP_Temperature_dam_D04/20190107T135612/pc_f40kHz.h5",
+    "arm": 1,
+    "archive_index": 118,
+    "file_id": 15117569,
+    "crc32": "054e8dc6",
+    "sha256": "850bac2277b50034e3b9e8154623aff3f4ee9d8748230fb3998edd1d68b50e0c"
+  },
+  {
+    "label": "D04",
+    "member": "OGW_CFRP_Temperature_dam_D04/20190107T162337/pc_f40kHz.h5",
+    "arm": 1,
+    "archive_index": 122,
+    "file_id": 15117569,
+    "crc32": "ec5271e9",
+    "sha256": "b1d3b70361115c9a5bbf33186a4cc7fc222588327e95e41df5ed61bae7fa655e"
+  },
+  {
+    "label": "D04",
+    "member": "OGW_CFRP_Temperature_dam_D04/20190107T182425/pc_f40kHz.h5",
+    "arm": 1,
+    "archive_index": 125,
+    "file_id": 15117569,
+    "crc32": "76fc22eb",
+    "sha256": "dab2c9a5133aa7f6213f2b3f058868da414bed46119f4b658d6bd73448fdc1f2"
+  },
+  {
+    "label": "D04",
+    "member": "OGW_CFRP_Temperature_dam_D04/20190107T202139/pc_f40kHz.h5",
+    "arm": 1,
+    "archive_index": 128,
+    "file_id": 15117569,
+    "crc32": "a42070c5",
+    "sha256": "aa0b6216cb5befef5eb0ccc75e502df879c1bbcf217dd294836ad6036b4948dc"
+  },
+  {
+    "label": "D04",
+    "member": "OGW_CFRP_Temperature_dam_D04/20190107T225612/pc_f40kHz.h5",
+    "arm": 1,
+    "archive_index": 132,
+    "file_id": 15117569,
+    "crc32": "530bac48",
+    "sha256": "34ac6eb89e2ec581f7100a57dca25f843a4748885705d778b713274e59f55cc2"
+  },
+  {
+    "label": "D04",
+    "member": "OGW_CFRP_Temperature_dam_D04/20190108T004830/pc_f40kHz.h5",
+    "arm": 1,
+    "archive_index": 135,
+    "file_id": 15117569,
+    "crc32": "8517022a",
+    "sha256": "7ce6ecf11e3deba04f62f6bcb2e1644cf2909d05e8feaf068b0967e5bc72ae70"
+  },
+  {
+    "label": "D04",
+    "member": "OGW_CFRP_Temperature_dam_D04/20190108T030319/pc_f40kHz.h5",
+    "arm": 1,
+    "archive_index": 139,
+    "file_id": 15117569,
+    "crc32": "9f7ea1d5",
+    "sha256": "dbc977403f936f8c3d25a83006abcf5e4da5a44a2a24a8f5e992d0a2250bb5f2"
+  },
+  {
+    "label": "D04",
+    "member": "OGW_CFRP_Temperature_dam_D04/20190108T044221/pc_f40kHz.h5",
+    "arm": 1,
+    "archive_index": 142,
+    "file_id": 15117569,
+    "crc32": "b99c4edb",
+    "sha256": "a1abb4bcc9bc1a8827dede3e7dc087aca74c83cea465f9e97b86bd540ae05ca8"
+  },
+  {
+    "label": "D04",
+    "member": "OGW_CFRP_Temperature_dam_D04/20190108T062109/pc_f40kHz.h5",
+    "arm": 1,
+    "archive_index": 145,
+    "file_id": 15117569,
+    "crc32": "f9ad4517",
+    "sha256": "b1051c0c1c2b3b6b9b3f6a02bce8efe90c8b71062bfa0a08406eb6f28bcd4ebb"
+  },
+  {
+    "label": "D04",
+    "member": "OGW_CFRP_Temperature_dam_D04/20190108T091257/pc_f40kHz.h5",
+    "arm": 1,
+    "archive_index": 149,
+    "file_id": 15117569,
+    "crc32": "a9c3fca8",
+    "sha256": "2eb87607f72f684f710fea7c63a3245f846afdd9b5f39039965124d7bebc2bda"
+  },
+  {
+    "label": "D04",
+    "member": "OGW_CFRP_Temperature_dam_D04/20190108T110610/pc_f40kHz.h5",
+    "arm": 1,
+    "archive_index": 152,
+    "file_id": 15117569,
+    "crc32": "b474df4c",
+    "sha256": "c5ae91c015e09fec1ad7e1f6fb5fdcea596a0e9c7f02be08faeb1e61a7510b8e"
+  },
+  {
+    "label": "D04",
+    "member": "OGW_CFRP_Temperature_dam_D04/20190108T131933/pc_f40kHz.h5",
+    "arm": 1,
+    "archive_index": 155,
+    "file_id": 15117569,
+    "crc32": "8d25e0cc",
+    "sha256": "1861e71dc4c4583eac8104ad300baa86190b45313b97c7ce28702180377311e4"
+  },
+  {
+    "label": "D04",
+    "member": "OGW_CFRP_Temperature_dam_D04/20190108T162700/pc_f40kHz.h5",
+    "arm": 1,
+    "archive_index": 159,
+    "file_id": 15117569,
+    "crc32": "6f42cd52",
+    "sha256": "f55ae4fecf953af5784c6ec5bf4dabdbd7ccb86f637d60e6f4ae63ce20b5584f"
+  },
+  {
+    "label": "D12",
+    "member": "OGW_CFRP_Temperature_dam_D12/20181223T151347/pc_f40kHz.h5",
+    "arm": 0,
+    "archive_index": 1,
+    "file_id": 15122537,
+    "crc32": "a76aff18",
+    "sha256": "53e381f8342496af304e62c2c63f327bc1311c65e152fb5b028f1ad7470ba3cd"
+  },
+  {
+    "label": "D12",
+    "member": "OGW_CFRP_Temperature_dam_D12/20181223T175304/pc_f40kHz.h5",
+    "arm": 0,
+    "archive_index": 5,
+    "file_id": 15122537,
+    "crc32": "86c3ff0b",
+    "sha256": "f3a9b78cee6d845bacdc028e710130f1957a1f069d10bc9ee68927582bee669f"
+  },
+  {
+    "label": "D12",
+    "member": "OGW_CFRP_Temperature_dam_D12/20181223T200535/pc_f40kHz.h5",
+    "arm": 0,
+    "archive_index": 8,
+    "file_id": 15122537,
+    "crc32": "104c51b7",
+    "sha256": "9bc58a3735f159a280e8ec9ae6360d62556bb300d15a9429af1194ff087154c2"
+  },
+  {
+    "label": "D12",
+    "member": "OGW_CFRP_Temperature_dam_D12/20181223T221430/pc_f40kHz.h5",
+    "arm": 0,
+    "archive_index": 11,
+    "file_id": 15122537,
+    "crc32": "dad2d3e0",
+    "sha256": "5cc2c78e0a54e5b6d52331b3f79c6391c8ff93d8db8347d46e6f45ea0430ea48"
+  },
+  {
+    "label": "D12",
+    "member": "OGW_CFRP_Temperature_dam_D12/20181224T010734/pc_f40kHz.h5",
+    "arm": 0,
+    "archive_index": 15,
+    "file_id": 15122537,
+    "crc32": "bc845ed0",
+    "sha256": "df380ccfa45792fefef1a8c5a6f14d77f580c59de11802c8980437e02ae7c1b5"
+  },
+  {
+    "label": "D12",
+    "member": "OGW_CFRP_Temperature_dam_D12/20181224T032031/pc_f40kHz.h5",
+    "arm": 0,
+    "archive_index": 18,
+    "file_id": 15122537,
+    "crc32": "d2f5709d",
+    "sha256": "cfe350ea0a61883385ac330e815a11dee1f70f924c1bbe8c89ae4cb6769c935f"
+  },
+  {
+    "label": "D12",
+    "member": "OGW_CFRP_Temperature_dam_D12/20181224T052633/pc_f40kHz.h5",
+    "arm": 0,
+    "archive_index": 21,
+    "file_id": 15122537,
+    "crc32": "c26d960a",
+    "sha256": "1ed567f388eb35be038308d759ab60c8dda3adf9a6d24a182a735d3ce9282f3c"
+  },
+  {
+    "label": "D12",
+    "member": "OGW_CFRP_Temperature_dam_D12/20181224T081018/pc_f40kHz.h5",
+    "arm": 0,
+    "archive_index": 25,
+    "file_id": 15122537,
+    "crc32": "0e98b4ec",
+    "sha256": "99108eacd053446f64c1c6fc8e32390ef0d4ec0f3503e6696be6c79c60d5278b"
+  },
+  {
+    "label": "D12",
+    "member": "OGW_CFRP_Temperature_dam_D12/20181224T100049/pc_f40kHz.h5",
+    "arm": 0,
+    "archive_index": 28,
+    "file_id": 15122537,
+    "crc32": "3a32fe2c",
+    "sha256": "314414f821cbdadce37e43077721d0ccc2e4976dfd48c3ee7f4068c335d763fc"
+  },
+  {
+    "label": "D12",
+    "member": "OGW_CFRP_Temperature_dam_D12/20181224T120300/pc_f40kHz.h5",
+    "arm": 0,
+    "archive_index": 31,
+    "file_id": 15122537,
+    "crc32": "c94d8cff",
+    "sha256": "1fb1133ef5f446120de104365846a5d8cd308422b1a2f1a221f4fc8efb4c78c9"
+  },
+  {
+    "label": "D12",
+    "member": "OGW_CFRP_Temperature_dam_D12/20181224T143006/pc_f40kHz.h5",
+    "arm": 0,
+    "archive_index": 35,
+    "file_id": 15122537,
+    "crc32": "96eb512c",
+    "sha256": "d1d5beb8c162ffcc33dd2dfb465fb2bc62cc27dafd97d54e4beba9245794a18a"
+  },
+  {
+    "label": "D12",
+    "member": "OGW_CFRP_Temperature_dam_D12/20181224T165419/pc_f40kHz.h5",
+    "arm": 0,
+    "archive_index": 38,
+    "file_id": 15122537,
+    "crc32": "d522db57",
+    "sha256": "dca0ea3072045754a56e7074a33f565c531ee96f4bf2ed36e9e31b4621492fea"
+  },
+  {
+    "label": "D12",
+    "member": "OGW_CFRP_Temperature_dam_D12/20181224T191245/pc_f40kHz.h5",
+    "arm": 0,
+    "archive_index": 41,
+    "file_id": 15122537,
+    "crc32": "ab6d8f48",
+    "sha256": "e3f13c4dc54a35dc2bb9ff41b86fd8fdc33a4059aa011d8a47416d0b27adb714"
+  },
+  {
+    "label": "D12",
+    "member": "OGW_CFRP_Temperature_dam_D12/20181224T220453/pc_f40kHz.h5",
+    "arm": 0,
+    "archive_index": 45,
+    "file_id": 15122537,
+    "crc32": "ada621bb",
+    "sha256": "8a4ca2d3596ef3c03879ac20b925028f4570a63a3f904239d2f7f4d49c705e7e"
+  },
+  {
+    "label": "D12",
+    "member": "OGW_CFRP_Temperature_dam_D12/20181225T000746/pc_f40kHz.h5",
+    "arm": 0,
+    "archive_index": 48,
+    "file_id": 15122537,
+    "crc32": "29a1affc",
+    "sha256": "30de440d6f8b765dedb13c77bf6a0ca8bed0be457a110fd40b85f2323e553d89"
+  },
+  {
+    "label": "D12",
+    "member": "OGW_CFRP_Temperature_dam_D12/20181225T021810/pc_f40kHz.h5",
+    "arm": 0,
+    "archive_index": 51,
+    "file_id": 15122537,
+    "crc32": "88b1cf78",
+    "sha256": "a94b4d89bcaf83c8282f923474e1d79009a31b25b5d9bf9b5db7319fa14a25b2"
+  },
+  {
+    "label": "D12",
+    "member": "OGW_CFRP_Temperature_dam_D12/20181225T045201/pc_f40kHz.h5",
+    "arm": 0,
+    "archive_index": 55,
+    "file_id": 15122537,
+    "crc32": "4e74b9f1",
+    "sha256": "b13f578f09f47e8ed4e79136d910b4a0e6d04c912ab990e30ea1be45d286701d"
+  },
+  {
+    "label": "D12",
+    "member": "OGW_CFRP_Temperature_dam_D12/20181225T063859/pc_f40kHz.h5",
+    "arm": 0,
+    "archive_index": 58,
+    "file_id": 15122537,
+    "crc32": "20576b36",
+    "sha256": "b01a8037dcccfa44ad87b62360da682ec7449ca329facaa2af8d6b59fd6e75e5"
+  },
+  {
+    "label": "D12",
+    "member": "OGW_CFRP_Temperature_dam_D12/20181225T081211/pc_f40kHz.h5",
+    "arm": 0,
+    "archive_index": 61,
+    "file_id": 15122537,
+    "crc32": "e937ddb6",
+    "sha256": "fe29a1a2f8cf48edcd0079860c48c2a0898ae187e15167876a289356fd0eca63"
+  },
+  {
+    "label": "D12",
+    "member": "OGW_CFRP_Temperature_dam_D12/20181225T102422/pc_f40kHz.h5",
+    "arm": 0,
+    "archive_index": 65,
+    "file_id": 15122537,
+    "crc32": "3f6f9577",
+    "sha256": "543f0020f956895d0b9457cd8950e71800caccb0f44030ee57655ae61f182505"
+  },
+  {
+    "label": "D12",
+    "member": "OGW_CFRP_Temperature_dam_D12/20181225T115522/pc_f40kHz.h5",
+    "arm": 0,
+    "archive_index": 68,
+    "file_id": 15122537,
+    "crc32": "f92e4ccf",
+    "sha256": "fb269ba920ae50e7e295b7bd22f118af27eb14c5a9b7b590b9189d099d75e828"
+  },
+  {
+    "label": "D12",
+    "member": "OGW_CFRP_Temperature_dam_D12/20181225T132551/pc_f40kHz.h5",
+    "arm": 0,
+    "archive_index": 71,
+    "file_id": 15122537,
+    "crc32": "c6bdf89b",
+    "sha256": "be5f4971a94e849d3e3c667049393d64f3c1a9d01f2e2deaad428ebbbe57e32e"
+  },
+  {
+    "label": "D12",
+    "member": "OGW_CFRP_Temperature_dam_D12/20181225T152709/pc_f40kHz.h5",
+    "arm": 0,
+    "archive_index": 75,
+    "file_id": 15122537,
+    "crc32": "61cb3028",
+    "sha256": "f66cb2c63403bb69192973b135dcde8bdaad530322f68e8f6b32b5b16d94830b"
+  },
+  {
+    "label": "D12",
+    "member": "OGW_CFRP_Temperature_dam_D12/20181225T165833/pc_f40kHz.h5",
+    "arm": 0,
+    "archive_index": 78,
+    "file_id": 15122537,
+    "crc32": "7dab6ac1",
+    "sha256": "e9affd2e4150ffdea181ae8788d7144184230a04bb72f13858ce59313051a65b"
+  },
+  {
+    "label": "D12",
+    "member": "OGW_CFRP_Temperature_dam_D12/20181225T183754/pc_f40kHz.h5",
+    "arm": 1,
+    "archive_index": 81,
+    "file_id": 15122537,
+    "crc32": "6b5929f0",
+    "sha256": "e42763dddb1b7cf0216d76ea6d2d29c27383ae875f7bfbd1b3629f4b36b42252"
+  },
+  {
+    "label": "D12",
+    "member": "OGW_CFRP_Temperature_dam_D12/20181225T210918/pc_f40kHz.h5",
+    "arm": 1,
+    "archive_index": 85,
+    "file_id": 15122537,
+    "crc32": "54a98349",
+    "sha256": "31759156e464ba72eb8011558a0b6e9c4629478c923569aae9ffce6d45a80e93"
+  },
+  {
+    "label": "D12",
+    "member": "OGW_CFRP_Temperature_dam_D12/20181225T225929/pc_f40kHz.h5",
+    "arm": 1,
+    "archive_index": 88,
+    "file_id": 15122537,
+    "crc32": "73cb22f9",
+    "sha256": "dca901d2ebe66bd1cd72e0c0b9dd9a7df69b73b49708ec1d2572c0067960f494"
+  },
+  {
+    "label": "D12",
+    "member": "OGW_CFRP_Temperature_dam_D12/20181226T004717/pc_f40kHz.h5",
+    "arm": 1,
+    "archive_index": 91,
+    "file_id": 15122537,
+    "crc32": "22493ef0",
+    "sha256": "49eb5a0d9e32e3cf3b1399d12b18b44a7d27045131ff2147a7bf1c7b4e245f1d"
+  },
+  {
+    "label": "D12",
+    "member": "OGW_CFRP_Temperature_dam_D12/20181226T031150/pc_f40kHz.h5",
+    "arm": 1,
+    "archive_index": 95,
+    "file_id": 15122537,
+    "crc32": "94229a7d",
+    "sha256": "e6db0709fa6329247de5c43154e17f06fe345ce0ded86533d709690d62e77523"
+  },
+  {
+    "label": "D12",
+    "member": "OGW_CFRP_Temperature_dam_D12/20181226T045557/pc_f40kHz.h5",
+    "arm": 1,
+    "archive_index": 98,
+    "file_id": 15122537,
+    "crc32": "0fae7ca3",
+    "sha256": "e5f205e4eded8c250aa4c17a5232f219f1b31c4c108126535318613ba5a47d24"
+  },
+  {
+    "label": "D12",
+    "member": "OGW_CFRP_Temperature_dam_D12/20181226T063629/pc_f40kHz.h5",
+    "arm": 1,
+    "archive_index": 101,
+    "file_id": 15122537,
+    "crc32": "6fa9565c",
+    "sha256": "216314aa966d68ea8b6d32449cf18ba810a9b52a2d94630c74b2d854aa41101a"
+  },
+  {
+    "label": "D12",
+    "member": "OGW_CFRP_Temperature_dam_D12/20181226T085155/pc_f40kHz.h5",
+    "arm": 1,
+    "archive_index": 105,
+    "file_id": 15122537,
+    "crc32": "547139b7",
+    "sha256": "a196d4f2cc47eb421f97b0ca6f49fc3f9876d81f792b67d10cce234393d68f3a"
+  },
+  {
+    "label": "D12",
+    "member": "OGW_CFRP_Temperature_dam_D12/20181226T104812/pc_f40kHz.h5",
+    "arm": 1,
+    "archive_index": 108,
+    "file_id": 15122537,
+    "crc32": "54509267",
+    "sha256": "e3b8e39cc51de4375d48807875e2d436008abd01ddabe39e2e648a6bc1d73f26"
+  },
+  {
+    "label": "D12",
+    "member": "OGW_CFRP_Temperature_dam_D12/20181226T130058/pc_f40kHz.h5",
+    "arm": 1,
+    "archive_index": 112,
+    "file_id": 15122537,
+    "crc32": "46f4d553",
+    "sha256": "bdfd842679d85c50e42fc286afe7e0022fbffd949ef5b2df0d6ab3c74d8702fa"
+  },
+  {
+    "label": "D12",
+    "member": "OGW_CFRP_Temperature_dam_D12/20181226T144128/pc_f40kHz.h5",
+    "arm": 1,
+    "archive_index": 115,
+    "file_id": 15122537,
+    "crc32": "613dc4c4",
+    "sha256": "228b75868d57cd7ccd4df2c09e0eb20f2415a095cd7cb0d93a03dd93ea22ae07"
+  },
+  {
+    "label": "D12",
+    "member": "OGW_CFRP_Temperature_dam_D12/20181226T163026/pc_f40kHz.h5",
+    "arm": 1,
+    "archive_index": 118,
+    "file_id": 15122537,
+    "crc32": "dfdff8a4",
+    "sha256": "cb684275c07d9948b3c1cf5f99525cb28308719c2cc62948172391fc08b8db43"
+  },
+  {
+    "label": "D12",
+    "member": "OGW_CFRP_Temperature_dam_D12/20181226T185059/pc_f40kHz.h5",
+    "arm": 1,
+    "archive_index": 122,
+    "file_id": 15122537,
+    "crc32": "6e3a76fe",
+    "sha256": "317a7079a6f27c176dd8911925ac75b6308312f768bf4a76fa4da3551536f471"
+  },
+  {
+    "label": "D12",
+    "member": "OGW_CFRP_Temperature_dam_D12/20181226T204615/pc_f40kHz.h5",
+    "arm": 1,
+    "archive_index": 125,
+    "file_id": 15122537,
+    "crc32": "102d2f88",
+    "sha256": "59eff333189b6a19ebd51c4a396fe46ab57e45ad5c789964ce6fba783eaf6d39"
+  },
+  {
+    "label": "D12",
+    "member": "OGW_CFRP_Temperature_dam_D12/20181227T030400/pc_f40kHz.h5",
+    "arm": 1,
+    "archive_index": 135,
+    "file_id": 15122537,
+    "crc32": "a0babc5f",
+    "sha256": "8034c88dc0f52718d1f3fe6e2c12fd1e522116f95de7e04664272ae5b02c7ace"
+  },
+  {
+    "label": "D12",
+    "member": "OGW_CFRP_Temperature_dam_D12/20181227T052127/pc_f40kHz.h5",
+    "arm": 1,
+    "archive_index": 139,
+    "file_id": 15122537,
+    "crc32": "232b1634",
+    "sha256": "d8c2204eedcaa8c5e901f3b590c7545763cf8ce043574c4fea039a3395243130"
+  },
+  {
+    "label": "D12",
+    "member": "OGW_CFRP_Temperature_dam_D12/20181227T070609/pc_f40kHz.h5",
+    "arm": 1,
+    "archive_index": 142,
+    "file_id": 15122537,
+    "crc32": "c5bafd0c",
+    "sha256": "8f45e5b3ad2ebee9c80808fe76abcbca7d9bcddf38d42794556a056477cdcc6a"
+  },
+  {
+    "label": "D12",
+    "member": "OGW_CFRP_Temperature_dam_D12/20181227T090204/pc_f40kHz.h5",
+    "arm": 1,
+    "archive_index": 145,
+    "file_id": 15122537,
+    "crc32": "8b713cb6",
+    "sha256": "9ed85a55d249ba86484c2817e3e3f70f29ac0bfc96b358d898d67a710a98c556"
+  },
+  {
+    "label": "D12",
+    "member": "OGW_CFRP_Temperature_dam_D12/20181227T120846/pc_f40kHz.h5",
+    "arm": 1,
+    "archive_index": 149,
+    "file_id": 15122537,
+    "crc32": "5f3c98ee",
+    "sha256": "20539b8f535d99ab4540507d13d0a32f655671b69ebe63795bd39eb470c923bf"
+  },
+  {
+    "label": "D12",
+    "member": "OGW_CFRP_Temperature_dam_D12/20181227T135205/pc_f40kHz.h5",
+    "arm": 1,
+    "archive_index": 152,
+    "file_id": 15122537,
+    "crc32": "0b38933f",
+    "sha256": "b58d44b3bbac8f2df6acd200f5eaf42ed1360edfaa422f2d8de368c2ca8ff4c2"
+  },
+  {
+    "label": "D12",
+    "member": "OGW_CFRP_Temperature_dam_D12/20181227T161432/pc_f40kHz.h5",
+    "arm": 1,
+    "archive_index": 155,
+    "file_id": 15122537,
+    "crc32": "ec6046b9",
+    "sha256": "5641159d371d9777979c18db3d75cc6d38cbf3e903d1ec3cbe168d82f8dca5f3"
+  },
+  {
+    "label": "D16",
+    "member": "OGW_CFRP_Temperature_dam_D16/20181230T124806/pc_f40kHz.h5",
+    "arm": 0,
+    "archive_index": 1,
+    "file_id": 15130364,
+    "crc32": "efbd0030",
+    "sha256": "8931f10f465659709c75b1da4b1a83fd1801b6c5a9dfa1a1edc3521f64829696"
+  },
+  {
+    "label": "D16",
+    "member": "OGW_CFRP_Temperature_dam_D16/20181230T154012/pc_f40kHz.h5",
+    "arm": 0,
+    "archive_index": 5,
+    "file_id": 15130364,
+    "crc32": "f03a1761",
+    "sha256": "d6a6a33a793d71ddc9ef48522c6e3286aa6d8a6721197bcace48031a028c82ab"
+  },
+  {
+    "label": "D16",
+    "member": "OGW_CFRP_Temperature_dam_D16/20181230T175632/pc_f40kHz.h5",
+    "arm": 0,
+    "archive_index": 8,
+    "file_id": 15130364,
+    "crc32": "62d53702",
+    "sha256": "da5ef8efb41ec144745dbaab0e402a2f5e2baa5d1c918ffb23b88ae4b560261a"
+  },
+  {
+    "label": "D16",
+    "member": "OGW_CFRP_Temperature_dam_D16/20181230T201032/pc_f40kHz.h5",
+    "arm": 0,
+    "archive_index": 11,
+    "file_id": 15130364,
+    "crc32": "af9f56f8",
+    "sha256": "a0fe06c2980162f922984dbeee0c1898b1ac50f9ea7307686b0f54695d82dcfb"
+  },
+  {
+    "label": "D16",
+    "member": "OGW_CFRP_Temperature_dam_D16/20181230T230832/pc_f40kHz.h5",
+    "arm": 0,
+    "archive_index": 15,
+    "file_id": 15130364,
+    "crc32": "cfdd3713",
+    "sha256": "a5cc9827c7b9c99af86ca7a5667025721c142d81d5062061c391641a7f1950bf"
+  },
+  {
+    "label": "D16",
+    "member": "OGW_CFRP_Temperature_dam_D16/20181231T011805/pc_f40kHz.h5",
+    "arm": 0,
+    "archive_index": 18,
+    "file_id": 15130364,
+    "crc32": "d61234fa",
+    "sha256": "3d70e518bc51beeccc6f98f105e2c0ad35c975d14dfffa670460d5d4f490d671"
+  },
+  {
+    "label": "D16",
+    "member": "OGW_CFRP_Temperature_dam_D16/20181231T031731/pc_f40kHz.h5",
+    "arm": 0,
+    "archive_index": 21,
+    "file_id": 15130364,
+    "crc32": "984235e7",
+    "sha256": "fa018704c50b37cbad3b1ae89451c626564a7888ceef3113bc2962082a5bcfe4"
+  },
+  {
+    "label": "D16",
+    "member": "OGW_CFRP_Temperature_dam_D16/20181231T054419/pc_f40kHz.h5",
+    "arm": 0,
+    "archive_index": 25,
+    "file_id": 15130364,
+    "crc32": "1199abde",
+    "sha256": "d36a28e43c0319b2567faa1d396e21e54f14ced11da29ce44ff817e4db4a5232"
+  },
+  {
+    "label": "D16",
+    "member": "OGW_CFRP_Temperature_dam_D16/20181231T074724/pc_f40kHz.h5",
+    "arm": 0,
+    "archive_index": 28,
+    "file_id": 15130364,
+    "crc32": "aa372507",
+    "sha256": "2985edc821adc478d293d2d485c50b66f5e68d50ae49899ca417c324c572e121"
+  },
+  {
+    "label": "D16",
+    "member": "OGW_CFRP_Temperature_dam_D16/20181231T094708/pc_f40kHz.h5",
+    "arm": 0,
+    "archive_index": 31,
+    "file_id": 15130364,
+    "crc32": "4d57a714",
+    "sha256": "938dda24d856630487c41ed48e08eccc1d0aac132845c6a755a3891769fb9b43"
+  },
+  {
+    "label": "D16",
+    "member": "OGW_CFRP_Temperature_dam_D16/20181231T123749/pc_f40kHz.h5",
+    "arm": 0,
+    "archive_index": 35,
+    "file_id": 15130364,
+    "crc32": "37a3a07b",
+    "sha256": "d0f3ffa698f12e01942d55454e4ba0944655c1a0952625208fb8a947ee63af48"
+  },
+  {
+    "label": "D16",
+    "member": "OGW_CFRP_Temperature_dam_D16/20181231T142045/pc_f40kHz.h5",
+    "arm": 0,
+    "archive_index": 38,
+    "file_id": 15130364,
+    "crc32": "d4003107",
+    "sha256": "70e49333881c7a7413d0aec2608a306344179ccb05530d57d700ba20c62dafd7"
+  },
+  {
+    "label": "D16",
+    "member": "OGW_CFRP_Temperature_dam_D16/20181231T164221/pc_f40kHz.h5",
+    "arm": 0,
+    "archive_index": 41,
+    "file_id": 15130364,
+    "crc32": "ec7581d2",
+    "sha256": "352fb3fbad4560552da8b979e1d1badf14a9a8047302c1075a599e5f61114884"
+  },
+  {
+    "label": "D16",
+    "member": "OGW_CFRP_Temperature_dam_D16/20181231T193038/pc_f40kHz.h5",
+    "arm": 0,
+    "archive_index": 45,
+    "file_id": 15130364,
+    "crc32": "c02b148f",
+    "sha256": "67df36ed73875782030d8fc01d9bfc825a1c3bcab9862511210806bfc9fd20e3"
+  },
+  {
+    "label": "D16",
+    "member": "OGW_CFRP_Temperature_dam_D16/20181231T213338/pc_f40kHz.h5",
+    "arm": 0,
+    "archive_index": 48,
+    "file_id": 15130364,
+    "crc32": "187e87d4",
+    "sha256": "84661fc4d748567e8cf971de6b7e10700b17d3727acbe01417429a90561db689"
+  },
+  {
+    "label": "D16",
+    "member": "OGW_CFRP_Temperature_dam_D16/20181231T233638/pc_f40kHz.h5",
+    "arm": 0,
+    "archive_index": 51,
+    "file_id": 15130364,
+    "crc32": "63ced152",
+    "sha256": "afafc75969f6cc10ba7d80c8cfd54ce5c677a55fcadc2930a1f9e81f639112de"
+  },
+  {
+    "label": "D16",
+    "member": "OGW_CFRP_Temperature_dam_D16/20190101T023239/pc_f40kHz.h5",
+    "arm": 0,
+    "archive_index": 55,
+    "file_id": 15130364,
+    "crc32": "8bcef117",
+    "sha256": "eae12b1285930b06d182ca99fbd7373249004ebca01719803642f70eace4a8e9"
+  },
+  {
+    "label": "D16",
+    "member": "OGW_CFRP_Temperature_dam_D16/20190101T042612/pc_f40kHz.h5",
+    "arm": 0,
+    "archive_index": 58,
+    "file_id": 15130364,
+    "crc32": "0f4dced6",
+    "sha256": "85afc08dad5c9df35fefe864e28340daa4bfba3558b284cb75a48c61270c5cea"
+  },
+  {
+    "label": "D16",
+    "member": "OGW_CFRP_Temperature_dam_D16/20190101T060026/pc_f40kHz.h5",
+    "arm": 0,
+    "archive_index": 61,
+    "file_id": 15130364,
+    "crc32": "19975ee8",
+    "sha256": "c05c168aa6a311a6b4f632b889acaf468e74a1dbae7ef18d8c06b1422dc7ab0c"
+  },
+  {
+    "label": "D16",
+    "member": "OGW_CFRP_Temperature_dam_D16/20190101T080143/pc_f40kHz.h5",
+    "arm": 0,
+    "archive_index": 65,
+    "file_id": 15130364,
+    "crc32": "94a3315b",
+    "sha256": "45d3b66ba3a4f40b47b096380d1ad56ae3ea5c8b2ca79579c07e8f5966a5d2ef"
+  },
+  {
+    "label": "D16",
+    "member": "OGW_CFRP_Temperature_dam_D16/20190101T093435/pc_f40kHz.h5",
+    "arm": 0,
+    "archive_index": 68,
+    "file_id": 15130364,
+    "crc32": "3fdd4dfd",
+    "sha256": "ebd611d7cfcc5795a447bf844f4f8337b68081d62d274e7bbad2148ffb26ecb5"
+  },
+  {
+    "label": "D16",
+    "member": "OGW_CFRP_Temperature_dam_D16/20190101T110810/pc_f40kHz.h5",
+    "arm": 0,
+    "archive_index": 71,
+    "file_id": 15130364,
+    "crc32": "17d85f2b",
+    "sha256": "3a07239e2a9262cb04244e647ae1e6ef058c6431f0ccb1d31fdc1e1d7b72b1f6"
+  },
+  {
+    "label": "D16",
+    "member": "OGW_CFRP_Temperature_dam_D16/20190101T130905/pc_f40kHz.h5",
+    "arm": 0,
+    "archive_index": 75,
+    "file_id": 15130364,
+    "crc32": "4b30f5f6",
+    "sha256": "468f00a1981f034f05392f9f54e5b541f8202db7d198ae5240b3dd217329ed5f"
+  },
+  {
+    "label": "D16",
+    "member": "OGW_CFRP_Temperature_dam_D16/20190101T143947/pc_f40kHz.h5",
+    "arm": 0,
+    "archive_index": 78,
+    "file_id": 15130364,
+    "crc32": "f70c211b",
+    "sha256": "7fccc32a2f47f6c5479f4ecc821f239538fe3357df13e44671786a674ac21b40"
+  },
+  {
+    "label": "D16",
+    "member": "OGW_CFRP_Temperature_dam_D16/20190101T163529/pc_f40kHz.h5",
+    "arm": 1,
+    "archive_index": 81,
+    "file_id": 15130364,
+    "crc32": "508c7bbe",
+    "sha256": "5741a093f581b80b0c86417579dc6dae91789698ee89f929f36707d302c3dc3d"
+  },
+  {
+    "label": "D16",
+    "member": "OGW_CFRP_Temperature_dam_D16/20190101T190121/pc_f40kHz.h5",
+    "arm": 1,
+    "archive_index": 85,
+    "file_id": 15130364,
+    "crc32": "0e9440a8",
+    "sha256": "8f8888a1b9792c5d01a75697c0d3059dc67ca759fdc6b94644132d5e64d59af4"
+  },
+  {
+    "label": "D16",
+    "member": "OGW_CFRP_Temperature_dam_D16/20190101T205447/pc_f40kHz.h5",
+    "arm": 1,
+    "archive_index": 88,
+    "file_id": 15130364,
+    "crc32": "77c12031",
+    "sha256": "33f629a48708b56121eb3d647d1914bdb8b146fa60575abc721ee2bf96d5c873"
+  },
+  {
+    "label": "D16",
+    "member": "OGW_CFRP_Temperature_dam_D16/20190101T224222/pc_f40kHz.h5",
+    "arm": 1,
+    "archive_index": 91,
+    "file_id": 15130364,
+    "crc32": "5eec7dda",
+    "sha256": "19ef69c001dc717f71c34df0b14ae07bfa6285a8c7644abef21208904fc94a24"
+  },
+  {
+    "label": "D16",
+    "member": "OGW_CFRP_Temperature_dam_D16/20190102T010207/pc_f40kHz.h5",
+    "arm": 1,
+    "archive_index": 95,
+    "file_id": 15130364,
+    "crc32": "577e699c",
+    "sha256": "6df6a7e6fc6cd68ea5c31123765385d024f811fda5d1c455a2a0f5be6e5d9fa4"
+  },
+  {
+    "label": "D16",
+    "member": "OGW_CFRP_Temperature_dam_D16/20190102T024255/pc_f40kHz.h5",
+    "arm": 1,
+    "archive_index": 98,
+    "file_id": 15130364,
+    "crc32": "516009d7",
+    "sha256": "59e661c39eec972279be9d34034d8618f0ba292634a6d40852481e84441e39ec"
+  },
+  {
+    "label": "D16",
+    "member": "OGW_CFRP_Temperature_dam_D16/20190102T042541/pc_f40kHz.h5",
+    "arm": 1,
+    "archive_index": 101,
+    "file_id": 15130364,
+    "crc32": "173c2359",
+    "sha256": "1394ac952ddf45bd9c298b0471f14e98a3d36d5a788c0e0bb90bc322561706d0"
+  },
+  {
+    "label": "D16",
+    "member": "OGW_CFRP_Temperature_dam_D16/20190102T064139/pc_f40kHz.h5",
+    "arm": 1,
+    "archive_index": 105,
+    "file_id": 15130364,
+    "crc32": "98179998",
+    "sha256": "65542f630a2f9b252a9a911eee8ffc01c46a25781255bf71142a81073433b699"
+  },
+  {
+    "label": "D16",
+    "member": "OGW_CFRP_Temperature_dam_D16/20190102T082134/pc_f40kHz.h5",
+    "arm": 1,
+    "archive_index": 108,
+    "file_id": 15130364,
+    "crc32": "fb8f4557",
+    "sha256": "e3ddccc0bde52a0f43601334c0c296f0d77279b4a4e956c305f26690c64fd4b7"
+  },
+  {
+    "label": "D16",
+    "member": "OGW_CFRP_Temperature_dam_D16/20190102T103541/pc_f40kHz.h5",
+    "arm": 1,
+    "archive_index": 112,
+    "file_id": 15130364,
+    "crc32": "6c290bfd",
+    "sha256": "8ebb44a168503fe87135e0440a70ee4c502f781c3fa81ccc43c98c64625c2963"
+  },
+  {
+    "label": "D16",
+    "member": "OGW_CFRP_Temperature_dam_D16/20190102T122133/pc_f40kHz.h5",
+    "arm": 1,
+    "archive_index": 115,
+    "file_id": 15130364,
+    "crc32": "d4198334",
+    "sha256": "762a5689317514b773b1d3cce4d2dd1f0235e1af9c6c8add1e4b19ff9b946e71"
+  },
+  {
+    "label": "D16",
+    "member": "OGW_CFRP_Temperature_dam_D16/20190102T140730/pc_f40kHz.h5",
+    "arm": 1,
+    "archive_index": 118,
+    "file_id": 15130364,
+    "crc32": "7562cf90",
+    "sha256": "170af50dc6f13e6098573bf7716f9881f3477810596879168ac2fcdc57e746a7"
+  },
+  {
+    "label": "D16",
+    "member": "OGW_CFRP_Temperature_dam_D16/20190102T163725/pc_f40kHz.h5",
+    "arm": 1,
+    "archive_index": 122,
+    "file_id": 15130364,
+    "crc32": "8e5e0e19",
+    "sha256": "30b421bc245a56dda41710356212707502944c4d997b8668afea6bc8f7f6ae61"
+  },
+  {
+    "label": "D16",
+    "member": "OGW_CFRP_Temperature_dam_D16/20190102T183134/pc_f40kHz.h5",
+    "arm": 1,
+    "archive_index": 125,
+    "file_id": 15130364,
+    "crc32": "ec5c79b1",
+    "sha256": "a6d3e86fa7a19bda5288e7eee2146f0be0394f8d836d8466978db717565a8e94"
+  },
+  {
+    "label": "D16",
+    "member": "OGW_CFRP_Temperature_dam_D16/20190102T202525/pc_f40kHz.h5",
+    "arm": 1,
+    "archive_index": 128,
+    "file_id": 15130364,
+    "crc32": "74f87366",
+    "sha256": "5e762cfd3e5cf014a2bb1ec90f94130be6d6cf3edaac6ca31f999c1c0b537eb2"
+  },
+  {
+    "label": "D16",
+    "member": "OGW_CFRP_Temperature_dam_D16/20190102T230050/pc_f40kHz.h5",
+    "arm": 1,
+    "archive_index": 132,
+    "file_id": 15130364,
+    "crc32": "a46e0e2e",
+    "sha256": "ca7f8b217a8bd3849b2f6061a22752075eb819784b887ec257a70c607baa39d8"
+  },
+  {
+    "label": "D16",
+    "member": "OGW_CFRP_Temperature_dam_D16/20190103T003906/pc_f40kHz.h5",
+    "arm": 1,
+    "archive_index": 135,
+    "file_id": 15130364,
+    "crc32": "c0fabde3",
+    "sha256": "6d3ef59bef44d4f923ad44b68a80c2111953d0398e5e626f0cfe669fa0587990"
+  },
+  {
+    "label": "D16",
+    "member": "OGW_CFRP_Temperature_dam_D16/20190103T025302/pc_f40kHz.h5",
+    "arm": 1,
+    "archive_index": 139,
+    "file_id": 15130364,
+    "crc32": "0142e7b3",
+    "sha256": "a68b5f006bc9ffa4b9e2ea630b5e7a0bf5bb668ee6cca5152a6a3c39c05503cf"
+  },
+  {
+    "label": "D16",
+    "member": "OGW_CFRP_Temperature_dam_D16/20190103T042851/pc_f40kHz.h5",
+    "arm": 1,
+    "archive_index": 142,
+    "file_id": 15130364,
+    "crc32": "94bbd78b",
+    "sha256": "fc38e4c87caf73cbed8065d43a457964befb68740d7a77043809af80c76a3aa1"
+  },
+  {
+    "label": "D16",
+    "member": "OGW_CFRP_Temperature_dam_D16/20190103T062430/pc_f40kHz.h5",
+    "arm": 1,
+    "archive_index": 145,
+    "file_id": 15130364,
+    "crc32": "dcfb6e32",
+    "sha256": "d2533776576609ed13b692d428fa7c37b90c4c80b2fea1c8fa3b195506a3f8fe"
+  },
+  {
+    "label": "D16",
+    "member": "OGW_CFRP_Temperature_dam_D16/20190103T090046/pc_f40kHz.h5",
+    "arm": 1,
+    "archive_index": 149,
+    "file_id": 15130364,
+    "crc32": "176a2948",
+    "sha256": "663acfa8a9898ea1cda943fa70c7a907598549677a2a557e4fe0786693ecab4c"
+  },
+  {
+    "label": "D16",
+    "member": "OGW_CFRP_Temperature_dam_D16/20190103T110322/pc_f40kHz.h5",
+    "arm": 1,
+    "archive_index": 152,
+    "file_id": 15130364,
+    "crc32": "61a2afec",
+    "sha256": "f7238f3d268d25ad44b683fa0672be9e1185358e712f4f0282ae51c58b608de1"
+  },
+  {
+    "label": "D16",
+    "member": "OGW_CFRP_Temperature_dam_D16/20190103T130200/pc_f40kHz.h5",
+    "arm": 1,
+    "archive_index": 155,
+    "file_id": 15130364,
+    "crc32": "d0dd1619",
+    "sha256": "ea5031e23adb569efbce2785f1f4c89ed996761678edadc297ca431ac33d8bf8"
+  },
+  {
+    "label": "D16",
+    "member": "OGW_CFRP_Temperature_dam_D16/20190103T153025/pc_f40kHz.h5",
+    "arm": 1,
+    "archive_index": 159,
+    "file_id": 15130364,
+    "crc32": "551171e6",
+    "sha256": "51a5938d49244e99004a15fcde9cf1878ca0c60357685c08685a6d32b9d39c2c"
+  },
+  {
+    "label": "D24",
+    "member": "OGW_CFRP_Temperature_dam_D24/20190108T205853/pc_f40kHz.h5",
+    "arm": 0,
+    "archive_index": 1,
+    "file_id": 15130196,
+    "crc32": "0be41d5e",
+    "sha256": "9c2997ec30d6e9c9435dde87d63f60c8168156a81105776345cf86952c6cc740"
+  },
+  {
+    "label": "D24",
+    "member": "OGW_CFRP_Temperature_dam_D24/20190108T233533/pc_f40kHz.h5",
+    "arm": 0,
+    "archive_index": 5,
+    "file_id": 15130196,
+    "crc32": "fd75aadf",
+    "sha256": "b899c457b02115acc3e2f4401edb0f2bccd682ab4414a9ac2d66cb84665bf85c"
+  },
+  {
+    "label": "D24",
+    "member": "OGW_CFRP_Temperature_dam_D24/20190109T015010/pc_f40kHz.h5",
+    "arm": 0,
+    "archive_index": 8,
+    "file_id": 15130196,
+    "crc32": "f609ec4c",
+    "sha256": "232b0f141df6be141051caaf43fd561ac865ef24c0e1711b4bce51753188c511"
+  },
+  {
+    "label": "D24",
+    "member": "OGW_CFRP_Temperature_dam_D24/20190109T040115/pc_f40kHz.h5",
+    "arm": 0,
+    "archive_index": 11,
+    "file_id": 15130196,
+    "crc32": "f354ccd5",
+    "sha256": "aa787f380ec97d9fece66677eabe717fa0d4f1c4313075fa85ee2616b39e6fe8"
+  },
+  {
+    "label": "D24",
+    "member": "OGW_CFRP_Temperature_dam_D24/20190109T070148/pc_f40kHz.h5",
+    "arm": 0,
+    "archive_index": 15,
+    "file_id": 15130196,
+    "crc32": "ac95f1e1",
+    "sha256": "3fcdae07a65f74550de6d468cf0b3f6cde2d0326946be4a5b0bce6099df612a8"
+  },
+  {
+    "label": "D24",
+    "member": "OGW_CFRP_Temperature_dam_D24/20190109T091525/pc_f40kHz.h5",
+    "arm": 0,
+    "archive_index": 18,
+    "file_id": 15130196,
+    "crc32": "a9732d16",
+    "sha256": "49530a374529675fd67d4672255bcfe33c9d8190e3d4b99ef478339a2031beba"
+  },
+  {
+    "label": "D24",
+    "member": "OGW_CFRP_Temperature_dam_D24/20190109T112602/pc_f40kHz.h5",
+    "arm": 0,
+    "archive_index": 21,
+    "file_id": 15130196,
+    "crc32": "0467a5e3",
+    "sha256": "9d0d553c511bed1014607e64537f9c0fa05fcccdcb43024ea1f9f7ac209f0773"
+  },
+  {
+    "label": "D24",
+    "member": "OGW_CFRP_Temperature_dam_D24/20190109T141906/pc_f40kHz.h5",
+    "arm": 0,
+    "archive_index": 25,
+    "file_id": 15130196,
+    "crc32": "3a22bfb2",
+    "sha256": "ec20119a5e2c434c4bffdb68eae82a8a924408190f875223f121e124204e5b88"
+  },
+  {
+    "label": "D24",
+    "member": "OGW_CFRP_Temperature_dam_D24/20190109T162306/pc_f40kHz.h5",
+    "arm": 0,
+    "archive_index": 28,
+    "file_id": 15130196,
+    "crc32": "55099166",
+    "sha256": "8ec6702fa60261a8e91d6bf5bdbc509f812925f01181f426b221603e6f6238fa"
+  },
+  {
+    "label": "D24",
+    "member": "OGW_CFRP_Temperature_dam_D24/20190109T183508/pc_f40kHz.h5",
+    "arm": 0,
+    "archive_index": 31,
+    "file_id": 15130196,
+    "crc32": "a81c124e",
+    "sha256": "c4e74fdddfd16c904fc49d699041b4c8473af5408bc9071b480f9adebe4ae023"
+  },
+  {
+    "label": "D24",
+    "member": "OGW_CFRP_Temperature_dam_D24/20190109T212206/pc_f40kHz.h5",
+    "arm": 0,
+    "archive_index": 35,
+    "file_id": 15130196,
+    "crc32": "aac84911",
+    "sha256": "a873fe9ca1241afbad2af73a116ee9fc538769e84a08d3d487830ca87e871656"
+  },
+  {
+    "label": "D24",
+    "member": "OGW_CFRP_Temperature_dam_D24/20190109T233853/pc_f40kHz.h5",
+    "arm": 0,
+    "archive_index": 38,
+    "file_id": 15130196,
+    "crc32": "66175456",
+    "sha256": "57f65d1eb776c6ae9b6548bbea9ff12813d5dcecdb95392dbe626f083e63c0ee"
+  },
+  {
+    "label": "D24",
+    "member": "OGW_CFRP_Temperature_dam_D24/20190110T020336/pc_f40kHz.h5",
+    "arm": 0,
+    "archive_index": 41,
+    "file_id": 15130196,
+    "crc32": "6352eb3a",
+    "sha256": "16568e6a566f59fb3089735c5e2259d4be80e1e8f0b02eb6a92aa1daca6c6acc"
+  },
+  {
+    "label": "D24",
+    "member": "OGW_CFRP_Temperature_dam_D24/20190110T045259/pc_f40kHz.h5",
+    "arm": 0,
+    "archive_index": 45,
+    "file_id": 15130196,
+    "crc32": "4ca87abe",
+    "sha256": "d6960adaf4c90e43225b96304bb7d12e3f02a29c37326a341e792812865b6f2c"
+  },
+  {
+    "label": "D24",
+    "member": "OGW_CFRP_Temperature_dam_D24/20190110T065730/pc_f40kHz.h5",
+    "arm": 0,
+    "archive_index": 48,
+    "file_id": 15130196,
+    "crc32": "084780b9",
+    "sha256": "47b2647ad5d505fb433ec50d5098b97cd3fa918e9f6b6a76987e8b5b3f751e2e"
+  },
+  {
+    "label": "D24",
+    "member": "OGW_CFRP_Temperature_dam_D24/20190110T090352/pc_f40kHz.h5",
+    "arm": 0,
+    "archive_index": 51,
+    "file_id": 15130196,
+    "crc32": "4ec1b3b5",
+    "sha256": "c7a256cb4ace5fd96a504cd994084a39fcdff410491c50d413fb9e69f62d6ac8"
+  },
+  {
+    "label": "D24",
+    "member": "OGW_CFRP_Temperature_dam_D24/20190110T114425/pc_f40kHz.h5",
+    "arm": 0,
+    "archive_index": 55,
+    "file_id": 15130196,
+    "crc32": "7dc370a5",
+    "sha256": "96e94b980df13055c4ebdd37931952c97a663b9f5cd73dacc85c8b7408199a97"
+  },
+  {
+    "label": "D24",
+    "member": "OGW_CFRP_Temperature_dam_D24/20190110T132626/pc_f40kHz.h5",
+    "arm": 0,
+    "archive_index": 58,
+    "file_id": 15130196,
+    "crc32": "963a4e20",
+    "sha256": "39a77fe4b46964057152b02d168258fe174a3ab58a41c4d003af212fe02a038d"
+  },
+  {
+    "label": "D24",
+    "member": "OGW_CFRP_Temperature_dam_D24/20190110T151349/pc_f40kHz.h5",
+    "arm": 0,
+    "archive_index": 61,
+    "file_id": 15130196,
+    "crc32": "a4e5b9f3",
+    "sha256": "3255fcffe89d7cd0079bac2cd4ec9b27b44a33cd80687a7442cd40f0b44672ba"
+  },
+  {
+    "label": "D24",
+    "member": "OGW_CFRP_Temperature_dam_D24/20190110T171840/pc_f40kHz.h5",
+    "arm": 0,
+    "archive_index": 65,
+    "file_id": 15130196,
+    "crc32": "2c3b2b03",
+    "sha256": "e3c7c798e8830082e19a5167f3106b0112275d30e1bfffa080c37da0e1f5ef20"
+  },
+  {
+    "label": "D24",
+    "member": "OGW_CFRP_Temperature_dam_D24/20190110T185001/pc_f40kHz.h5",
+    "arm": 0,
+    "archive_index": 68,
+    "file_id": 15130196,
+    "crc32": "250718e7",
+    "sha256": "e68fa42d387df90d5abaa07adcdadfb40ffa347e84a4cb7e68bb7f3e416daa52"
+  },
+  {
+    "label": "D24",
+    "member": "OGW_CFRP_Temperature_dam_D24/20190110T202342/pc_f40kHz.h5",
+    "arm": 0,
+    "archive_index": 71,
+    "file_id": 15130196,
+    "crc32": "d8f2b393",
+    "sha256": "c996600461e9e6cdf93258e9a71e61ab8f345847c70161ed7ddca275665d0a40"
+  },
+  {
+    "label": "D24",
+    "member": "OGW_CFRP_Temperature_dam_D24/20190110T222601/pc_f40kHz.h5",
+    "arm": 0,
+    "archive_index": 75,
+    "file_id": 15130196,
+    "crc32": "4d431e77",
+    "sha256": "08ef75d138e6b7b283b8a525c3eba952f2bf975655bebaccd0faeb579242c4a8"
+  },
+  {
+    "label": "D24",
+    "member": "OGW_CFRP_Temperature_dam_D24/20190111T001656/pc_f40kHz.h5",
+    "arm": 0,
+    "archive_index": 78,
+    "file_id": 15130196,
+    "crc32": "b4a0a94f",
+    "sha256": "e404d3501690a351a87893c0194e76c2b6dcc73a00ef9888e16a194e9c13bd97"
+  },
+  {
+    "label": "D24",
+    "member": "OGW_CFRP_Temperature_dam_D24/20190111T015519/pc_f40kHz.h5",
+    "arm": 1,
+    "archive_index": 81,
+    "file_id": 15130196,
+    "crc32": "81393517",
+    "sha256": "9c56ac8824415f0f994aa60ba01f15053484447fa3a65201519ee2688a897071"
+  },
+  {
+    "label": "D24",
+    "member": "OGW_CFRP_Temperature_dam_D24/20190111T043009/pc_f40kHz.h5",
+    "arm": 1,
+    "archive_index": 85,
+    "file_id": 15130196,
+    "crc32": "2bc9f1ff",
+    "sha256": "5bb9b491e8a6a8b32a1bea52055410c7722a2a5c2f89cb9ff098b10ea4aa7ab7"
+  },
+  {
+    "label": "D24",
+    "member": "OGW_CFRP_Temperature_dam_D24/20190111T061928/pc_f40kHz.h5",
+    "arm": 1,
+    "archive_index": 88,
+    "file_id": 15130196,
+    "crc32": "a5b0ccfc",
+    "sha256": "d258917665c9b84a3da482b59b2a5b2d14c7170a3c70e7d0e54e7dcc4db50c4c"
+  },
+  {
+    "label": "D24",
+    "member": "OGW_CFRP_Temperature_dam_D24/20190111T080707/pc_f40kHz.h5",
+    "arm": 1,
+    "archive_index": 91,
+    "file_id": 15130196,
+    "crc32": "561dedc2",
+    "sha256": "349d591bc074c17a5ca15f06f2629584a263559eb0098b61d7de8b7cf97532a6"
+  },
+  {
+    "label": "D24",
+    "member": "OGW_CFRP_Temperature_dam_D24/20190111T103055/pc_f40kHz.h5",
+    "arm": 1,
+    "archive_index": 95,
+    "file_id": 15130196,
+    "crc32": "d5d281ca",
+    "sha256": "175d855c9678ab2b3095ef6d7c433ee3597b188e7b10ba1997d44bed54880a0d"
+  },
+  {
+    "label": "D24",
+    "member": "OGW_CFRP_Temperature_dam_D24/20190111T121502/pc_f40kHz.h5",
+    "arm": 1,
+    "archive_index": 98,
+    "file_id": 15130196,
+    "crc32": "127fd98c",
+    "sha256": "7fb075a9b21332b3b1ec5ccc423d87b9d4cdc9a407a5d92a9debb2235b3d873d"
+  },
+  {
+    "label": "D24",
+    "member": "OGW_CFRP_Temperature_dam_D24/20190111T135726/pc_f40kHz.h5",
+    "arm": 1,
+    "archive_index": 101,
+    "file_id": 15130196,
+    "crc32": "64ee2031",
+    "sha256": "a8a063b7becee81247b5b232cf2e3dfd294d6b5e405416a48f082b93cf98bd91"
+  },
+  {
+    "label": "D24",
+    "member": "OGW_CFRP_Temperature_dam_D24/20190111T161557/pc_f40kHz.h5",
+    "arm": 1,
+    "archive_index": 105,
+    "file_id": 15130196,
+    "crc32": "1ace808a",
+    "sha256": "95ef7629d289d80f126c36d911c8e2737c91e77a6f49a707f50a46c7ebefdb48"
+  },
+  {
+    "label": "D24",
+    "member": "OGW_CFRP_Temperature_dam_D24/20190111T180854/pc_f40kHz.h5",
+    "arm": 1,
+    "archive_index": 108,
+    "file_id": 15130196,
+    "crc32": "42efc2a2",
+    "sha256": "0b86dc4a15b460870d1c2d5d4400a157dcfc6e05cc2f8ea69f8dd5fffa1f1c5f"
+  },
+  {
+    "label": "D24",
+    "member": "OGW_CFRP_Temperature_dam_D24/20190111T203748/pc_f40kHz.h5",
+    "arm": 1,
+    "archive_index": 112,
+    "file_id": 15130196,
+    "crc32": "be4f974d",
+    "sha256": "99de33dbe6a7f7d0cd87abb9f08d08fbf9da7d0056e545401d88434c0d4dfc32"
+  },
+  {
+    "label": "D24",
+    "member": "OGW_CFRP_Temperature_dam_D24/20190111T221706/pc_f40kHz.h5",
+    "arm": 1,
+    "archive_index": 115,
+    "file_id": 15130196,
+    "crc32": "3e3ae487",
+    "sha256": "73a7175578d6d06531a56797574a9e9114d2277a84c313a4010d35b1f1dde525"
+  },
+  {
+    "label": "D24",
+    "member": "OGW_CFRP_Temperature_dam_D24/20190111T235803/pc_f40kHz.h5",
+    "arm": 1,
+    "archive_index": 118,
+    "file_id": 15130196,
+    "crc32": "f36fc6ce",
+    "sha256": "329704327cb7d835bd632e66f24020f04d021d130c3f7954ca9e173ad1bb0b93"
+  },
+  {
+    "label": "D24",
+    "member": "OGW_CFRP_Temperature_dam_D24/20190112T022747/pc_f40kHz.h5",
+    "arm": 1,
+    "archive_index": 122,
+    "file_id": 15130196,
+    "crc32": "dab7865e",
+    "sha256": "f6933dea54f4b1b03db898353309150d1a15fa8e52ed3561d2ce64b455cd4094"
+  },
+  {
+    "label": "D24",
+    "member": "OGW_CFRP_Temperature_dam_D24/20190112T042800/pc_f40kHz.h5",
+    "arm": 1,
+    "archive_index": 125,
+    "file_id": 15130196,
+    "crc32": "1be667bb",
+    "sha256": "cd9297f6e160f3d92ac90db6de47960033da5cd3f7f3d11bebabf66ba05e2fa9"
+  },
+  {
+    "label": "D24",
+    "member": "OGW_CFRP_Temperature_dam_D24/20190112T062515/pc_f40kHz.h5",
+    "arm": 1,
+    "archive_index": 128,
+    "file_id": 15130196,
+    "crc32": "238827f1",
+    "sha256": "afa19b8578cbfe5f1f43860ce911953f7e417cb55b0815daa0d5ce13eef2df35"
+  },
+  {
+    "label": "D24",
+    "member": "OGW_CFRP_Temperature_dam_D24/20190112T085519/pc_f40kHz.h5",
+    "arm": 1,
+    "archive_index": 132,
+    "file_id": 15130196,
+    "crc32": "a7053387",
+    "sha256": "d1c8c0b1af1e82473dde42c1db0f3f47d4a51885a761bb9f3852d532c3ad9549"
+  },
+  {
+    "label": "D24",
+    "member": "OGW_CFRP_Temperature_dam_D24/20190112T104224/pc_f40kHz.h5",
+    "arm": 1,
+    "archive_index": 135,
+    "file_id": 15130196,
+    "crc32": "b6589e1a",
+    "sha256": "fe8d1817440960d5e14c715601ceed598ec5fb9d8d94b08c93acaa201ea7448f"
+  },
+  {
+    "label": "D24",
+    "member": "OGW_CFRP_Temperature_dam_D24/20190112T125902/pc_f40kHz.h5",
+    "arm": 1,
+    "archive_index": 139,
+    "file_id": 15130196,
+    "crc32": "41648695",
+    "sha256": "d898240c54fc0f8e8b6fa384c570d8cee85577f7540086ca8389409c89cb9331"
+  },
+  {
+    "label": "D24",
+    "member": "OGW_CFRP_Temperature_dam_D24/20190112T143720/pc_f40kHz.h5",
+    "arm": 1,
+    "archive_index": 142,
+    "file_id": 15130196,
+    "crc32": "9c697f85",
+    "sha256": "c485aa087b5b2294007509a8d7a5fd3f35c818018052959033c79de36675e4ec"
+  },
+  {
+    "label": "D24",
+    "member": "OGW_CFRP_Temperature_dam_D24/20190112T161746/pc_f40kHz.h5",
+    "arm": 1,
+    "archive_index": 145,
+    "file_id": 15130196,
+    "crc32": "95c9e492",
+    "sha256": "2fa26a0a0ef81f3e7373c9080af979a9cb7b577baa1e1bb797170c32ed06d929"
+  },
+  {
+    "label": "D24",
+    "member": "OGW_CFRP_Temperature_dam_D24/20190112T185342/pc_f40kHz.h5",
+    "arm": 1,
+    "archive_index": 149,
+    "file_id": 15130196,
+    "crc32": "e6709cf5",
+    "sha256": "2185a783b5d2b2deaab4c0c613d42a47eaaa9e93a93865873146c025b09a556e"
+  },
+  {
+    "label": "D24",
+    "member": "OGW_CFRP_Temperature_dam_D24/20190112T205001/pc_f40kHz.h5",
+    "arm": 1,
+    "archive_index": 152,
+    "file_id": 15130196,
+    "crc32": "21e8ece5",
+    "sha256": "9dd1d04fb318b772069419da9cc41959a460d681e98f3d4cac8341063e33249c"
+  },
+  {
+    "label": "D24",
+    "member": "OGW_CFRP_Temperature_dam_D24/20190112T230754/pc_f40kHz.h5",
+    "arm": 1,
+    "archive_index": 155,
+    "file_id": 15130196,
+    "crc32": "48be1663",
+    "sha256": "d4a873f324f11bc9fad0e15bf0f7d14b61986b0c53bdc1f6470794b1cc3546a4"
+  },
+  {
+    "label": "D24",
+    "member": "OGW_CFRP_Temperature_dam_D24/20190113T014336/pc_f40kHz.h5",
+    "arm": 1,
+    "archive_index": 159,
+    "file_id": 15130196,
+    "crc32": "def48e21",
+    "sha256": "1b87411786fc695efcc2f198a5365922106183aedf04e078b2eef8b89764b65d"
+  }
+]

@@ -1,5 +1,7 @@
 # AeroTwin: Physics-guided and uncertainty-aware monitoring of a composite plate under thermal variation and sensor dropout
 
+The follow-up evaluates phase-matched calibration and separate localization methods. [V2 results](../v2_results.md)
+
 ## Abstract
 
 We evaluate a CPU-first guided-wave framework on 96 experimental 40 kHz acquisitions from Open Guided Waves #2. The framework combines a temperature-conditioned waveform reference, geometry-gated residual features, an ensemble classifier, split-conformal decision sets, and RAPID imaging. On 30 cooling acquisitions at or below 52 °C, the ensemble reaches binary AUROC 0.958 and macro-F1 0.850. Fixed-reference logistic regression reaches AUROC 1.000 on the same split. Observed conformal coverage is 80% at a nominal 90%, and mean localization error is 149 mm. The ensemble abstains on all 20 high-temperature acquisitions and flags all 16 second-cycle healthy acquisitions at its raw binary threshold. These results expose an operating-condition shift that persists despite temperature-conditioned features.
@@ -48,11 +50,11 @@ The raw 1D CNN obtained AUROC 0.743. Its physics-guided counterpart obtained 0.2
 
 The high-temperature holdout had AUROC 0.484 and zero acceptance. All 16 second-cycle healthy observations exceeded the raw binary threshold. Synthetic noise reduced acceptance from 96.7% clean to 60.0% at 10 dB and 0% at 0 dB. Across three randomly sampled six-sensor masks, average AUROC fell to 0.57 with zero acceptance. These abstentions are evidence of a conservative decision mechanism under the selected perturbations. They provide no test of coverage guarantees under shift.
 
-Across 24 damaged cooling acquisitions, the mean RAPID error was 149.0 mm and the median was 97.1 mm. Withholding each location from supervised training gave binary AUROC from 0.72 to 0.89 and mean localization error from 80.4 to 210.4 mm. The transducer layout and fixed ellipse geometry constrain the map and can concentrate evidence away from a disc. [Full robustness and localization metrics](../../frontend/public/replay/benchmark.json)
+Across 24 damaged cooling acquisitions, the mean RAPID error was 149.0 mm and the median was 97.1 mm. Withholding each location from supervised training gave binary AUROC from 0.72 to 0.89 and mean localization error from 80.4 to 210.4 mm. The transducer layout and fixed ellipse geometry constrain the map and can concentrate evidence away from a disc. [V1 robustness and localization metrics](../results/v1-benchmark.json)
 
 ## 6. Computational performance
 
-The nine-model registry occupies about 5.0 MB, including the healthy reference. In the measured Windows CPU run, ensemble probability inference had p95 latency of 20.7 ms and the full diagnosis excluding mapping had p95 latency of 138 ms. Classical comparison and evaluation took 45.6 seconds through the model loop. The physics-guided logistic pipeline exported to a 3.3 kB ONNX graph. On the same feature vector, the native and ONNX predictions agreed at $10^{-5}$ absolute tolerance, with p95 latencies of 1.50 and 0.028 ms. Peak RSS for the extended experiment was approximately 0.70 GB. Timing covers one machine, one benchmark run and the stated model scope. [Benchmark measurements](../../frontend/public/replay/benchmark.json)
+The nine-model registry occupies about 5.0 MB, including the healthy reference. In the measured Windows CPU run, ensemble probability inference had p95 latency of 20.7 ms and the full diagnosis excluding mapping had p95 latency of 138 ms. Classical comparison and evaluation took 45.6 seconds through the model loop. The physics-guided logistic pipeline exported to a 3.3 kB ONNX graph. On the same feature vector, the native and ONNX predictions agreed at $10^{-5}$ absolute tolerance, with p95 latencies of 1.50 and 0.028 ms. Peak RSS for the extended experiment was approximately 0.70 GB. Timing covers one machine, one benchmark run and the stated model scope. [V1 benchmark measurements](../results/v1-benchmark.json)
 
 ## 7. Limitations and conclusion
 

@@ -8,7 +8,7 @@ import sqlite3
 from contextlib import asynccontextmanager, closing
 from dataclasses import dataclass
 from pathlib import Path
-from typing import Annotated
+from typing import Annotated, Literal
 
 import joblib
 import numpy as np
@@ -28,7 +28,15 @@ Sensor = Annotated[int, Field(ge=1, le=12)]
 
 class Prediction(BaseModel):
     id: str = Field(min_length=1, max_length=100)
-    model: str = Field(default="AeroTwin", max_length=64)
+    model: str | None = Field(default=None, max_length=64)
+
+
+class Inspection(Prediction):
+    include_maps: bool = False
+
+
+class Localization(Prediction):
+    method: Literal["continuous", "coordinates", "known"] | None = None
 
 
 class Signal(Prediction):
@@ -55,9 +63,14 @@ class State:
         return self.records[id]
 
     def model(self, name):
+        name = name or self.primary
         if name not in self.models:
             raise HTTPException(404, "Model unavailable")
         return self.models[name]
+
+    @property
+    def primary(self):
+        return self.benchmark.get("primary_model", "AeroTwin")
 
     def history(self, event=None):
         self.database.parent.mkdir(parents=True, exist_ok=True)
@@ -110,15 +123,23 @@ def create_app(dataset: Path, directory: Path, frontend: Path):
             raise HTTPException(422, str(error)) from error
 
     @app.post("/api/v1/predict")
-    def predict(request: Prediction):
-        event = state.model(request.model).diagnose(state.get(request.id), mapping=False)
-        event["model"] = request.model
-        state.history(event)
+    def predict(request: Inspection):
+        event = state.model(request.model).diagnose(state.get(request.id), mapping=request.include_maps)
+        event["model"] = request.model or state.primary
+        state.history({key: value for key, value in event.items()
+                       if key not in ("map", "known_site_map", "coordinate_map")})
         return event
 
     @app.post("/api/v1/localize")
-    def localize(request: Prediction):
-        return state.model(request.model).diagnose(state.get(request.id))["map"]
+    def localize(request: Localization):
+        result = state.model(request.model).diagnose(state.get(request.id))
+        fields = {"continuous": "map", "coordinates": "coordinate_map", "known": "known_site_map"}
+        if request.method is None:
+            return result.get("coordinate_map", result["map"])
+        field = fields[request.method]
+        if field not in result:
+            raise HTTPException(422, "This method has no map for the selected model or acquisition")
+        return result[field]
 
     @app.post("/api/v1/simulate")
     def simulate(request: Simulation):
@@ -151,7 +172,7 @@ def create_app(dataset: Path, directory: Path, frontend: Path):
             return
         try:
             for record in list(state.records.values())[start:start + limit]:
-                event = await run_in_threadpool(state.models["AeroTwin"].diagnose, record)
+                event = await run_in_threadpool(state.model(None).diagnose, record)
                 await socket.send_json(event)
                 await asyncio.sleep(1)
             await socket.close()

@@ -27,6 +27,8 @@ export type Diagnosis = Acquisition & {
   disagreement: number | null
   class_probabilities: Record<string, number> | null
   map?: Plate
+  known_site_map?: Plate
+  coordinate_map?: Plate
 }
 export type Trace = {
   actuator: number
@@ -53,6 +55,7 @@ export type Index = {
   sensors: Record<string, [number, number]>
   measurements: Acquisition[]
   models: string[]
+  primary_model?: string
 }
 export type Metrics = {
   n: number
@@ -63,6 +66,9 @@ export type Metrics = {
   fnr: number | null
   fpr: number | null
   conformal_coverage: number
+  covered?: number
+  mean_set_size?: number
+  coverage_by_outcome?: Record<string, { n: number; covered: number }>
   acceptance: number
   selective_error: number | null
   risk_coverage: { coverage: number; risk: number }[]
@@ -74,11 +80,17 @@ export type Benchmark = {
   source: string
   partitions: Record<string, Acquisition[]>
   models: Record<string, Metrics>
+  primary_model?: string
+  condition_matrix?: Record<string, Record<string, Metrics>>
+  localization_comparison?: Record<string, Record<string, {
+    n: number; localized: number; mean_mm: number | null; fraction_within_50_mm: number | null
+  }>>
+  calibration?: { nominal_coverage: number; counts: Record<string, number>; source: string }
   robustness: Record<string, Pick<Metrics, 'auroc' | 'acceptance' | 'conformal_coverage'>>
   temperature_shift: Metrics
   independent_healthy_cycle: Metrics
-  unseen_positions: { held_out: string; n: number; auroc: number; localization_mean_mm: number }[]
+  unseen_positions: { held_out: string; n: number; auroc: number; localization_mean_mm: number; coordinate_regression_mean_mm?: number }[]
   localization: { n: number; mean_mm: number; median_mm: number }
-  efficiency: Record<string, number>
+  efficiency: Record<string, number | Record<string, number>>
   neural_baselines?: Record<string, Metrics>
 }

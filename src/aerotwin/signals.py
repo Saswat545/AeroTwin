@@ -6,7 +6,7 @@ import numpy as np
 import pywt
 from scipy import signal, stats
 
-MODES = ("fixed", "nearest", "aligned", "stretch", "regression")
+MODES = ("fixed", "nearest", "aligned", "stretch", "regression", "interpolated")
 
 
 def bandpass(waveform, fs, carrier):
@@ -49,6 +49,14 @@ class Reference:
         if mode == "regression":
             bounded = np.clip(temperature, self.temperature.min(), self.temperature.max())
             return self.coefficients[0] + (bounded - self.temperature.mean()) * self.coefficients[1]
+        if mode == "interpolated":
+            order = np.argsort(self.temperature)
+            upper = int(np.searchsorted(self.temperature[order], temperature, side="right"))
+            low, high = order[max(0, upper - 1)], order[min(upper, len(order) - 1)]
+            if low == high:
+                return self.waveforms[low]
+            weight = (temperature - self.temperature[low]) / (self.temperature[high] - self.temperature[low])
+            return (1 - weight) * self.waveforms[low] + weight * self.waveforms[high]
         index = int(np.argmin(np.abs(self.temperature - temperature))) if mode != "fixed" else 0
         reference = self.waveforms[index]
         limit = min(round(fs * 12e-6), reference.shape[-1] // 4)

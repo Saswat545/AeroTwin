@@ -47,20 +47,22 @@ def write_json(path, payload):
 
 def export(records, registry, benchmark, output):
     output.mkdir(parents=True, exist_ok=True)
-    detector = registry["AeroTwin"]
+    primary = benchmark.get("primary_model", "AeroTwin")
+    detector = registry[primary]
     lookup = {r.id: r for r in records}
-    matched = benchmark["partitions"]["test"]
+    replay_partitions = benchmark.get("replay_partitions", benchmark["partitions"])
+    matched = replay_partitions["test"]
     selected = []
     for label in benchmark["labels"]:
         candidates = [r for r in matched if r["label"] == label]
         selected.append(lookup[candidates[len(candidates) // 2]["id"]])
-    hottest = max(benchmark["partitions"]["hot"], key=lambda r: r["temperature_c"], default=None)
+    hottest = max(replay_partitions["hot"], key=lambda r: r["temperature_c"], default=None)
     if hottest:
         selected.append(lookup[hottest["id"]])
     selected.sort(key=lambda r: r.timestamp)
     write_json(output / "index.json", {"dataset": benchmark["source"], "sensors": SENSORS,
                                      "measurements": [r.metadata() for r in selected],
-                                     "models": list(registry)})
+                                     "models": list(registry), "primary_model": primary})
     write_json(output / "benchmark.json", benchmark)
     for record in selected:
         diagnosis = detector.diagnose(record)

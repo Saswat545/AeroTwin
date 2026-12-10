@@ -58,11 +58,15 @@ def classification(labels, probabilities):
 
 def evaluate_records(records, detector):
     results = [detector.diagnose(record, mapping=False) for record in records]
+    return score_diagnoses(records, results)
+
+
+def score_diagnoses(records, results):
     probabilities = np.array([list(r["class_probabilities"].values()) for r in results])
     labels = [r.label for r in records]
     metrics = classification(labels, probabilities)
     covered = np.array(["healthy" if label == "Undamaged" else "damage" for label in labels])
-    contains = [truth in r["prediction_set"] for truth, r in zip(covered, results)]
+    contains = np.array([truth in r["prediction_set"] for truth, r in zip(covered, results, strict=True)])
     accepted = np.array([r["status"] != "Insufficient evidence" for r in results])
     errors = (1 - probabilities[:, 0] >= 0.5) != (covered == "damage")
     accepted_errors = np.array([r["status"] != "No damage detected" for r in results]) != (covered == "damage")
@@ -70,6 +74,11 @@ def evaluate_records(records, detector):
     risks = [{"coverage": (i + 1) / len(records), "risk": float(rate)}
              for i, rate in enumerate(np.cumsum(errors[order]) / np.arange(1, len(records) + 1))]
     return dict(metrics, conformal_coverage=float(np.mean(contains)),
+                covered=int(contains.sum()),
+                mean_set_size=float(np.mean([len(r["prediction_set"]) for r in results])),
+                coverage_by_outcome={name: {"n": int((covered == name).sum()),
+                                            "covered": int(contains[covered == name].sum())}
+                                     for name in ("healthy", "damage")},
                 acceptance=float(accepted.mean()),
                 selective_error=float(accepted_errors[accepted].mean()) if accepted.any() else None,
                 risk_coverage=risks)

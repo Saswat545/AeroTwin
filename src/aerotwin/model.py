@@ -55,11 +55,14 @@ def extract(record, reference, mode, physics):
         return None, paths, np.array([])
     features, scores = path_features(record.waveform[quality], expected[quality], record.fs,
                                     distances(paths), physics)
+    return pool_path_features(features, paths), paths, scores
+
+
+def pool_path_features(features, paths):
     across = (paths[:, 0] <= 6) & (paths[:, 1] > 6)
     crossing = features[across] if np.any(across) else features
-    summary = np.concatenate([np.quantile(block, [0.5, 0.9, 1], axis=0).ravel()
-                              for block in (features, crossing)])
-    return summary, paths, scores
+    return np.concatenate([np.quantile(block, [0.5, 0.9, 1], axis=0).ravel()
+                           for block in (features, crossing)])
 
 
 def conformal_quantile(scores, alpha):

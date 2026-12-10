@@ -3,15 +3,19 @@
 AeroTwin is a CPU-first research prototype for ultrasonic guided-wave monitoring of a composite plate. It moves measured Open Guided Waves #2 records through a reproducible signal and model pipeline, then replays them in a digital twin workstation.
 
 - [Open the experimental workstation](https://saswat545.github.io/AeroTwin/)
-- [Read the research manuscript](research/paper/manuscript.md)
+- [Read the V2 results](research/v2_results.md), [V2 protocol](research/v2_protocol.md), and [V1 manuscript](research/paper/manuscript.md)
 - [Inspect the benchmark and split assignments](frontend/public/replay/benchmark.json)
 - [Watch the demonstration](docs/aerotwin-demo.mp4)
 
-## Results
+## Published V1 baseline
 
 The checked-in release uses 96 acquisitions at 40 kHz, with 66 paths per acquisition. In the 30-acquisition cooling test, the AeroTwin ensemble reached **0.958 binary AUROC**, **0.850 macro-F1**, **80% binary prediction-set coverage**, and **149 mm mean localization error**. Fixed-reference logistic regression reached 1.000 AUROC on that split. The ensemble abstained on all 20 held-out hot acquisitions. Its false-positive rate at the raw 0.5 damage threshold was 100% on the 16 acquisitions in the second healthy cycle.
 
 The dataset contains one CFRP plate and one temperature cycle per reference damage position. Warming and cooling arms share an experimental cycle. [Dataset and limits](research/experiment_protocol.md)
+
+## V2 results
+
+On the 46-acquisition cooling holdout, class-conditional sets covered all 46 outcomes. Coordinate regression averaged **20.6 mm** on the damaged acquisitions from the trained sites. V1 RAPID averaged **151.5 mm** on those same measurements. V2's path-normalized RAPID reached **185.5 mm**. Shifted coverage was **60.8%** at high temperatures and **79.2%** in the second healthy cycle. The release pins 285 real acquisitions at 40 kHz. [V2 results and scope](research/v2_results.md)
 
 ## Run the bundled workstation
 
@@ -48,7 +52,24 @@ aerotwin serve
 
 Open [the local workstation](http://127.0.0.1:8000) or [the OpenAPI explorer](http://127.0.0.1:8000/docs). The service uses locally trained models, all ingested acquisitions and 66 selectable paths. It supports custom perturbations, WebSocket replay and SQLite inspection history. Keep the locally generated registry with its matching Parquet dataset.
 
-The core experiment also runs with just `pip install -e .` and `aerotwin experiment`. Append `--tracking-uri sqlite:///mlflow.sqlite3` after installing `.[tracking]` to record the run and register the physics-guided logistic pipeline in MLflow. The CPU model service and portable workstation load the classical ensemble. The optional CNN comparisons and ONNX logistic export are produced by the benchmark.
+The core V1 experiment also runs with just `pip install -e .` and `aerotwin experiment`. Append `--tracking-uri sqlite:///mlflow.sqlite3` after installing `.[tracking]` to record the run and register the physics-guided logistic pipeline in MLflow. The optional V1 CNN comparisons and ONNX logistic export are produced by the benchmark.
+
+## Reproduce the V2 comparison
+
+First run the V1 download, preparation and experiment above to produce the published baselines. V2 adds a denser 40 kHz sample and reuses the downloaded V1 files. The raw V2 subset is about 4 GB. The localization comparison reports known-site recognition and full-plate search separately.
+
+```powershell
+aerotwin download --from-manifest data/manifests/ogw2-v2.json --manifest-name ogw2-v2.json
+aerotwin prepare --manifest data/raw/ogw2-v2.json --dataset data/processed/ogw2-v2.parquet
+aerotwin experiment-v2
+aerotwin export --dataset data/processed/ogw2-v2.parquet --artifacts artifacts/local/v2
+npm --prefix frontend run build
+$env:AEROTWIN_DATASET = "data/processed/ogw2-v2.parquet"
+$env:AEROTWIN_ARTIFACTS = "artifacts/local/v2"
+aerotwin serve
+```
+
+The [V2 manifest](data/manifests/ogw2-v2.json) pins the released HDF5 members and checksums. The [V2 protocol](research/v2_protocol.md) documents the held-out sets, temperature guards and coverage interpretation. The historical [V1 report](research/results/v1-benchmark.json) preserves the original comparisons.
 
 ## Verification and container
 

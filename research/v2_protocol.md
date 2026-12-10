@@ -1,0 +1,23 @@
+# AeroTwin V2 experiment protocol
+
+## Evaluation design
+
+V2 targets 24 timestamps per thermal arm at 40 kHz from the same Open Guided Waves #2 archives. The released manifest pins 285 of 288 planned records. Three D12 cooling records at archive indices 128, 132, and 159 were omitted after repeated download timeouts. The denser midpoint sample contains the 96 published V1 acquisitions and adds new timestamps from the same cycles. The 52 °C boundary and all V1 cooling acquisitions are retained. V2 reports the expanded cooling set, its intersection with the original V1 test, and the additional cooling timestamps. The remaining high-temperature observations and second healthy cycle are evaluated separately. [Data paper](https://doi.org/10.1038/s41597-019-0208-1)
+
+The warming archive index modulo 16 allocates offsets 0–5 to fitting and offsets 7–14 to the warming calibration comparator. Offsets 6 and 15 provide buffers. The healthy reference for each fitted feature vector excludes healthy acquisitions in the same 16-index temporal block. The deployed reference uses all eligible healthy training acquisitions. Cooling observations and conformal calibration records have no role in fitting the detector, choosing the localization indicator, or selecting ellipse width.
+
+After the warming-only pilot recorded 74.7% binary set coverage on all 91 cooling observations, we added a phase-matched calibration comparison. For each condition, order the additional cooling acquisitions by archive index and take the midpoint of nine equal rank bins. This generates 45 calibration acquisitions and retains 46 for evaluation. Selection uses archive rank and condition labels, with no use of individual scores. The 30 published V1 cooling acquisitions remain in the evaluation. The 16 remaining additional acquisitions provide a sensitivity check within the same already-audited plate and cycles. Coverage observed on this follow-up split should be verified in an independent campaign.
+
+## Detection and calibration
+
+Class-balanced logistic regression uses residual energy in three distance-dependent time windows, log energy change and correlation against an interpolated healthy waveform. Each input summarizes path medians and 90th percentiles across all usable and cross-row paths. The interpolation uses bracketing training temperatures and clamps outside the observed range. The model calibrates separate finite-sample order statistics for the healthy and damage outcomes at nominal 90%. Coverage counts the presence of the true outcome in the binary set. Acceptance counts the decisions that survive set ambiguity, valid path count and the thermal-range guard. Empirical coverage, set size, acceptance and selective error are reported together. [Split conformal prediction](https://arxiv.org/abs/2107.07511)
+
+## Localization
+
+The continuous method averages path evidence inside each ellipse, using weights from the variability of cross-fitted healthy residuals. It excludes pixels with fewer than three contributing paths or fewer than 2.5 effective weighted paths. A training-only comparison selects one of three ellipse widths and four path indicators. The same selection is repeated without the omitted damage position when that position is held out. [Intersection-density motivation](https://www.ndt.net/article/ewshm2024/papers/761_manuscript.pdf)
+
+The known-site localizer fits a separate multinomial logistic model on damaged training rows with fixed-reference waveform features. It assigns evidence to the training sites and reports the most probable site. Its performance measures recognition of the four repeatable experimental positions. The coordinate regressor uses ridge regression on the same feature families while retaining path identities, with training-median replacement for unavailable paths. It predicts continuous panel coordinates. Leave-one-position-out analysis excludes the test position during fitting and calibration and evaluates both continuous methods.
+
+## Comparators and robustness
+
+Compare the original V1 ensemble and fixed-reference logistic model with V2 on identical evaluation acquisitions. Noise samples and sensor masks are shared across all models. The robustness matrix uses the published V1 cooling subset so it can be compared with the original test. For each dropout count, use three deterministic random masks. Six disabled transducers leave 15 paths and trigger the minimum-path rule. The single specimen and one installation cycle per damage site limit generalization. Calibration observations within each cycle are dependent, so nominal coverage provides a design target for empirical testing.

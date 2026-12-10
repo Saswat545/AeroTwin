@@ -36,3 +36,17 @@ test('small viewport exposes navigation and keeps the page within the screen', a
   await expect(page.getByRole('heading', { name: 'Measured acquisitions' })).toBeVisible()
   expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBe(390)
 })
+
+test('switches between continuous and known-site maps and compares matched splits', async ({ page }) => {
+  await page.goto('/diagnostics')
+  const method = page.getByRole('combobox', { name: 'Localization method' })
+  await expect(method).toBeVisible()
+  await expect(method).toHaveValue('coordinates')
+  await method.selectOption('known')
+  await expect(method).toHaveValue('known')
+  await expect(page.getByText('Known-site estimate')).toBeVisible()
+  await page.getByRole('link', { name: 'Model Benchmark' }).click()
+  await page.getByRole('combobox', { name: 'Benchmark split' }).selectOption('published_v1_cooling')
+  await expect(page.getByRole('row', { name: /V2 known sites/ })).toBeVisible()
+  await expect(page.getByRole('columnheader', { name: 'Mean set size' })).toBeVisible()
+})

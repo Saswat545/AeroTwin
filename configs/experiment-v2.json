@@ -1,0 +1,13 @@
+{
+  "seed": 42,
+  "alpha": 0.1,
+  "unseen_temperature_above_c": 52,
+  "warming_block_width": 16,
+  "fit_slots": [0, 1, 2, 3, 4, 5],
+  "calibration_slots": [7, 8, 9, 10, 11, 12, 13, 14],
+  "cooling_calibration_per_condition": 9,
+  "ellipse_parameters": [1.08, 1.15, 1.25],
+  "noise_db": [30, 20, 10, 0],
+  "dropout_counts": [1, 2, 3, 6],
+  "dropout_repetitions": 3
+}
