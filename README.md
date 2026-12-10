@@ -1,21 +1,51 @@
+<img src="frontend/public/mark.svg" width="64" height="64" alt="AeroTwin logo">
+
 # AeroTwin
 
-AeroTwin is a CPU-first research prototype for ultrasonic guided-wave monitoring of a composite plate. It moves measured Open Guided Waves #2 records through a reproducible signal and model pipeline, then replays them in a digital twin workstation.
+AeroTwin uses ultrasonic measurements to locate simulated damage on a carbon-fibre plate. Its browser workstation lets you inspect the original signals, compare spatial estimates, and see when a detector abstains as temperature or sensor availability changes.
 
-- [Open the experimental workstation](https://saswat545.github.io/AeroTwin/)
-- [Read the V2 results](research/v2_results.md), [V2 protocol](research/v2_protocol.md), and [V1 manuscript](research/paper/manuscript.md)
-- [Inspect the benchmark and split assignments](frontend/public/replay/benchmark.json)
-- [Watch the demonstration](docs/aerotwin-demo.mp4)
+[Open the workstation](https://saswat545.github.io/AeroTwin/) · [Watch the recorded demo](https://raw.githubusercontent.com/Saswat545/AeroTwin/main/docs/aerotwin-demo.mp4) · [Read the research protocol](research/v2_protocol.md)
 
-## Published V1 baseline
+[![AeroTwin workstation and measured plate map. Select to watch the demo.](frontend/public/preview.png)](https://raw.githubusercontent.com/Saswat545/AeroTwin/main/docs/aerotwin-demo.mp4)
 
-The checked-in release uses 96 acquisitions at 40 kHz, with 66 paths per acquisition. In the 30-acquisition cooling test, the AeroTwin ensemble reached **0.958 binary AUROC**, **0.850 macro-F1**, **80% binary prediction-set coverage**, and **149 mm mean localization error**. Fixed-reference logistic regression reached 1.000 AUROC on that split. The ensemble abstained on all 20 held-out hot acquisitions. Its false-positive rate at the raw 0.5 damage threshold was 100% on the 16 acquisitions in the second healthy cycle.
+## What the measurements show
 
-The dataset contains one CFRP plate and one temperature cycle per reference damage position. Warming and cooling arms share an experimental cycle. [Dataset and limits](research/experiment_protocol.md)
+V2 pins 285 acquisitions at 40 kHz from one plate instrumented with 12 transducers. The cooling evaluation contains 46 acquisitions, including 37 damaged observations across four sites represented in training.
 
-## V2 results
+| On the cooling holdout | Result |
+| --- | ---: |
+| Coordinate regression, mean position error | **20.6 mm** |
+| V1 RAPID, same damaged observations | 151.5 mm |
+| Positions estimated within 50 mm | 36 / 37 |
+| Binary detector AUROC | 0.913 |
+| Prediction sets containing the true label | 46 / 46 |
+| Accepted decisions | 27 / 46 |
+| Errors among accepted decisions | 0 / 27 |
 
-On the 46-acquisition cooling holdout, class-conditional sets covered all 46 outcomes. Coordinate regression averaged **20.6 mm** on the damaged acquisitions from the trained sites. V1 RAPID averaged **151.5 mm** on those same measurements. V2's path-normalized RAPID reached **185.5 mm**. Shifted coverage was **60.8%** at high temperatures and **79.2%** in the second healthy cycle. The release pins 285 real acquisitions at 40 kHz. [V2 results and scope](research/v2_results.md)
+Holding out an entire site raised mean localization error to **121.5–357.4 mm**. Coverage fell to **60.8%** at high temperatures and **79.2%** in the second healthy cycle. These experiments quantify how strongly the results depend on location and environment. [All V2 results](research/v2_results.md) · [Machine-readable benchmark](frontend/public/replay/benchmark.json)
+
+## How AeroTwin works
+
+```mermaid
+flowchart LR
+    A["OGW2 HDF5 acquisitions"] --> B["Checksum verification and Parquet storage"]
+    B --> C["Temperature-conditioned reference and path features"]
+    C --> D["Logistic detector and conformal sets"]
+    C --> E["Ridge coordinate estimate"]
+    D --> F["Benchmark and replay export"]
+    E --> F
+    F --> G["Static workstation on GitHub Pages"]
+    B --> H["FastAPI local service"]
+    H --> I["Interactive workstation with custom perturbations"]
+```
+
+| Layer | Implementation |
+| --- | --- |
+| Data and signal processing | Python, HDF5, Parquet, NumPy and SciPy |
+| Models and calibration | scikit-learn, coordinate regression and class-conditional conformal sets |
+| Local service | FastAPI, WebSocket replay and SQLite inspection history |
+| Browser | React, TypeScript, Vite and Canvas signal plots |
+| Delivery and verification | GitHub Pages, Docker, pytest and Playwright |
 
 ## Run the bundled workstation
 

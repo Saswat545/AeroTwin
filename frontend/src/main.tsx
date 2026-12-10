@@ -1,3 +1,5 @@
+import { VisuallyHidden } from '@astryxdesign/core/VisuallyHidden'
+import '@astryxdesign/core/astryx.css'
 import '@fontsource-variable/inter'
 import '@fontsource-variable/space-grotesk'
 import '@fontsource-variable/jetbrains-mono'
@@ -371,7 +373,7 @@ function Workstation() {
 
   return <div className="shell">
     <aside className={'sidebar ' + (menu ? 'open' : '')}>
-      <Link to="/" className="brand"><span className="brand-icon"><CircuitBoard size={21} /></span><span>AeroTwin<small>RESEARCH WORKSTATION</small></span></Link>
+      <Link to="/" className="brand"><img width="40" height="40" alt="" src={import.meta.env.BASE_URL + "mark.svg"} /><span>AeroTwin<small>RESEARCH WORKSTATION</small></span></Link>
       <div className="nav-group">WORKSPACE</div>
       <nav aria-label="Workspace">{routes.map(([url, title, Icon]) => <NavLink to={url} key={url}><Icon size={17} /><span>{title}</span></NavLink>)}</nav>
       <div className="sidebar-foot"><div className="mono"><span className="dot ok" />RECORDED DATA</div><a href="https://github.com/Saswat545/AeroTwin">Source repository <ArrowRight size={12} /></a></div>
@@ -388,14 +390,18 @@ function Workstation() {
       <Routes>
         <Route path="/" element={<>
           <div className="hero">
-            <div className="hero-copy"><div className="kicker"><span /> OPEN GUIDED WAVES / CFRP PLATE</div>
-              <h1>Read the waves.<br /><em>Locate the damage.</em></h1>
-              <p>A research workstation for guided-wave structural monitoring. Replay laboratory acquisitions, examine the ultrasonic signals, and see when the model abstains.</p>
+            <div className="hero-copy">
+              <h1>Locating damage with guided waves</h1>
+              <p>Follow an ultrasonic pulse across a carbon-fibre plate. Compare its measured response with a healthy reference and inspect where AeroTwin places the damage.</p>
               <div className="hero-actions"><Link className="primary" to="/dashboard">Open Mission Control <ArrowRight size={17} /></Link><Link to="/research">Read the methods <ArrowRight size={15} /></Link></div>
             </div>
             {result && index && <div className="hero-plate"><PlateChart diagnosis={result} sensors={index.sensors} paths={true} truth={false} /><div className="mono">RECORDED ACQUISITION · {result.frequency_hz / 1000} kHz</div></div>}
           </div>
-          {stats}
+          <section className="findings"><h2>Cooling-arm results</h2><div className="finding-grid">
+          <div><strong>20.6 mm</strong><p>Mean position error across 37 damaged acquisitions at four trained sites.</p></div>
+          <div><strong>46 / 46<VisuallyHidden> covered outcomes on the cooling holdout</VisuallyHidden></strong><p>Prediction sets containing the measured label. The model accepted 27 decisions.</p></div>
+          <div><strong>121–357 mm</strong><p>Mean error when a site was excluded from training, depending on the site.</p></div>
+          </div><Link to="/models">Explore the benchmark <ArrowRight size={15}/></Link></section>
         </>} />
         <Route path="/dashboard" element={result && index ? <>{stats}{replayBar}
           <div className="main-grid"><MapCard result={result} index={index} /><div className="stack">
