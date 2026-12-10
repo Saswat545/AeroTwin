@@ -1,0 +1,10 @@
+# Package versions used for the recorded classical and ONNX study.
+numpy==2.4.6
+scipy==1.17.1
+h5py==3.16.0
+pyarrow==26.0.1
+PyWavelets==1.9.0
+scikit-learn==1.9.1
+xgboost==3.2.0
+onnxruntime==1.32.0
+skl2onnx==1.20.0

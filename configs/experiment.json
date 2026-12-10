@@ -1,0 +1,8 @@
+{
+  "seed": 42,
+  "alpha": 0.1,
+  "unseen_temperature_above_c": 52,
+  "noise_db": [30, 20, 10, 0],
+  "dropout_counts": [1, 2, 3, 6],
+  "dropout_repetitions": 3
+}

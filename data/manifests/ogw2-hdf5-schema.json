@@ -1,0 +1,78 @@
+{
+  "CTC/Humidity": {
+    "shape": [
+      1
+    ],
+    "dtype": "float64"
+  },
+  "CTC/Temperature": {
+    "shape": [
+      1
+    ],
+    "dtype": "float64"
+  },
+  "Temperature/values": {
+    "shape": [
+      2
+    ],
+    "dtype": "float64"
+  },
+  "command/pitchcatch/channels": {
+    "shape": [
+      66,
+      2
+    ],
+    "dtype": "uint8"
+  },
+  "command/pitchcatch/sampling_frequency": {
+    "shape": [
+      1
+    ],
+    "dtype": "float64"
+  },
+  "command/pitchcatch/signal_cycles": {
+    "shape": [
+      1
+    ],
+    "dtype": "float64"
+  },
+  "command/pitchcatch/signal_data": {
+    "shape": [
+      1,
+      5001
+    ],
+    "dtype": "float64"
+  },
+  "command/pitchcatch/signal_frequency": {
+    "shape": [
+      1
+    ],
+    "dtype": "float64"
+  },
+  "command/pitchcatch/signal_numbers": {
+    "shape": [
+      66
+    ],
+    "dtype": "uint8"
+  },
+  "pitchcatch/catch": {
+    "shape": [
+      66,
+      13108
+    ],
+    "dtype": "float64"
+  },
+  "pitchcatch/pitch": {
+    "shape": [
+      66,
+      13108
+    ],
+    "dtype": "float64"
+  },
+  "timestamp": {
+    "shape": [
+      1
+    ],
+    "dtype": "float64"
+  }
+}
